@@ -7,6 +7,118 @@ import { withLiveClock } from "./pipeline/clock";
 
 const TMP_FILE = "/tmp/asset_liberator_targets_store.json";
 const INGESTED_DATA_PATH = path.resolve(process.cwd(), "data/ingested-targets.json");
+const REGISTRY_DATA_PATH = path.resolve(process.cwd(), "data/dispatched_recipients_registry.json");
+
+interface DispatchedRegistryItem {
+  email: string;
+  firstSent: string;
+  lastSent: string;
+  count: number;
+  ticker?: string;
+  subjects?: string[];
+}
+
+interface DispatchedRegistry {
+  updatedAt: string;
+  recipients: Record<string, DispatchedRegistryItem>;
+}
+
+function loadDispatchedRegistry(): Record<string, DispatchedRegistryItem> {
+  try {
+    if (fs.existsSync(REGISTRY_DATA_PATH)) {
+      const raw = fs.readFileSync(REGISTRY_DATA_PATH, "utf-8");
+      const parsed = JSON.parse(raw) as DispatchedRegistry;
+      if (parsed && parsed.recipients) {
+        return parsed.recipients;
+      }
+    }
+  } catch (err) {
+    console.warn("Failed to load dispatched_recipients_registry.json:", err);
+  }
+  return {};
+}
+
+function enrichTargetsWithDispatchRegistry(targets: TargetCompany[]): TargetCompany[] {
+  const registry = loadDispatchedRegistry();
+  const regEmails = Object.keys(registry);
+  if (regEmails.length === 0) return targets;
+
+  return targets.map((target) => {
+    let hasDispatched = false;
+    let latestDispatchDate = target.crm?.lastContactDate || "";
+    const existingActivities = target.crm?.activities || [];
+    const newActivities = [...existingActivities];
+    const existingNotes = target.crm?.notes || [];
+    const newNotes = [...existingNotes];
+
+    const enrichedContacts = (target.contacts || []).map((c) => {
+      const cleanEmail = (c.email || "").trim().toLowerCase();
+      let reg = cleanEmail ? registry[cleanEmail] : null;
+      if (!reg && cleanEmail && target.ticker) {
+        const prefix = cleanEmail.split("@")[0];
+        reg = Object.values(registry).find(
+          (r) => r.ticker === target.ticker && r.email && r.email.toLowerCase().split("@")[0] === prefix
+        ) || null;
+      }
+      if (reg) {
+        hasDispatched = true;
+        if (!latestDispatchDate || reg.lastSent > latestDispatchDate) {
+          latestDispatchDate = reg.lastSent;
+        }
+
+        const subj = (reg.subjects && reg.subjects[0]) || "Confidential Carve-Out & Recapitalization Proposal";
+
+        // Check if activity already exists
+        const actExists = newActivities.some((a) => a.type === "email" && a.summary.includes(c.email));
+        if (!actExists) {
+          newActivities.unshift({
+            id: `act-dispatch-${reg.lastSent}-${c.id}`,
+            date: reg.lastSent,
+            type: "email",
+            summary: `Dispatched personalized carve-out proposal to ${c.name} (${c.title}, ${c.email}) via ricomiller@gmail.com. Subject: "${subj}"`,
+          });
+        }
+
+        const noteExists = newNotes.some((n) => n.text.includes(c.email));
+        if (!noteExists) {
+          newNotes.unshift({
+            id: `note-dispatch-${reg.lastSent}-${c.id}`,
+            date: reg.lastSent,
+            author: "Eric Miller <ricomiller@gmail.com>",
+            text: `Outbound carve-out proposal delivered to ${c.name} (${c.email}). Subject: "${subj}"`,
+          });
+        }
+
+        return {
+          ...c,
+          emailDispatched: {
+            date: reg.lastSent,
+            subject: subj,
+            count: reg.count || 1,
+            account: "ricomiller@gmail.com",
+          },
+        };
+      }
+      return c;
+    });
+
+    const stage = (hasDispatched && (target.crm.stage === "new"))
+      ? ("outreach_sent" as const)
+      : target.crm.stage;
+
+    return {
+      ...target,
+      contacts: enrichedContacts,
+      crm: {
+        ...target.crm,
+        stage,
+        lastContactDate: latestDispatchDate || target.crm.lastContactDate,
+        activities: newActivities,
+        notes: newNotes,
+      },
+    };
+  });
+}
 
 // Global in-memory cache across serverless warm invocations
 declare global {
@@ -78,8 +190,9 @@ export function getServerTargets(): TargetCompany[] {
     return updated.map((t) => withLiveClock(t, now));
   }
 
-  globalThis.__asset_liberator_targets = mergedBase;
-  return mergedBase.map((t) => withLiveClock(t, now));
+  const enriched = enrichTargetsWithDispatchRegistry(mergedBase);
+  globalThis.__asset_liberator_targets = enriched;
+  return enriched.map((t) => withLiveClock(t, now));
 }
 
 export function saveServerTargets(targets: TargetCompany[]): void {

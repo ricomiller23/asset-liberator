@@ -97,6 +97,12 @@ export interface ExecutiveContact {
   address?: string;
   roleSummary: string;
   receptivityScore: "very_high" | "high" | "moderate";
+  emailDispatched?: {
+    date: string;
+    subject: string;
+    count: number;
+    account: string;
+  };
 }
 
 export interface CrmNote {

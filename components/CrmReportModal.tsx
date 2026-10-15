@@ -57,7 +57,8 @@ export const CrmReportModal: React.FC<CrmReportModalProps> = ({
 
   // Compute report data dynamically from current targets
   const reportData = useMemo(() => {
-    return buildCrmReport(targets, period, "2026-10-05");
+    const today = new Date().toISOString().split("T")[0];
+    return buildCrmReport(targets, period, today);
   }, [targets, period]);
 
   const { metrics, activities, targetRows, notes } = reportData;

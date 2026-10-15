@@ -1,5 +1,13 @@
 import { TargetCompany, ExecutiveContact } from "../types";
 
+export function getFirstName(fullName: string): string {
+  if (!fullName) return "";
+  let clean = fullName.replace(/,?\s*(Esq\.?|JD|MD|M\.D\.?|Ph\.?D\.?|Jr\.?|Sr\.?|[IVX]+)$/i, "").trim();
+  clean = clean.replace(/^(Dr\.?|Mr\.?|Ms\.?|Mrs\.?)\s+/i, "").trim();
+  const parts = clean.split(/\s+/);
+  return parts[0] || fullName;
+}
+
 export interface OutreachTemplate {
   id: string;
   name: string;
@@ -14,7 +22,7 @@ export const OUTREACH_TEMPLATES: OutreachTemplate[] = [
     name: "Operating Founder Liberation & Clean Shell Rollup",
     targetRole: "Operating Subsidiary",
     subject: (target, contact) => `CONFIDENTIAL: Strategic Recapitalization & Carve-Out Proposal for ${target.asset.subsidiaryName}`,
-    body: (target, contact) => `Dear ${contact.name},
+    body: (target, contact) => `Dear ${getFirstName(contact.name)},
 
 I am reaching out confidentially regarding ${target.asset.subsidiaryName}. Our investment group specializes in special situations recapitalizations and public company corporate restructurings.
 
@@ -39,7 +47,7 @@ Direct: (949) 555-0190 | Confidential M&A Desk`
     name: "Senior Note Purchase & Cash Payoff Offer",
     targetRole: "Senior Creditor",
     subject: (target, contact) => `OFFER TO PURCHASE: Defaulted Senior Credit Position on ${target.asset.subsidiaryName} (${target.ticker})`,
-    body: (target, contact) => `Dear ${contact.name},
+    body: (target, contact) => `Dear ${getFirstName(contact.name)},
 
 I am writing to submit an expression of interest to acquire the first-lien senior secured debt position held by ${contact.entity === "Senior Creditor" ? contact.name : target.extractionFeasibility.seniorSecuredHolder} with respect to ${target.asset.subsidiaryName} / ${target.name} (${target.ticker}).
 
@@ -65,7 +73,7 @@ Direct: (949) 555-0190`
     name: "Consensual Carve-Out & Liability Discharge (Parent CEO)",
     targetRole: "Public Parent",
     subject: (target, contact) => `Confidential: Proposal to Relieve Parent Overhead & Carve Out ${target.asset.subsidiaryName}`,
-    body: (target, contact) => `Dear ${contact.name},
+    body: (target, contact) => `Dear ${getFirstName(contact.name)},
 
 We are writing to propose a consensual transaction structure that resolves the pressing balance sheet liabilities of ${target.name} (${target.ticker}) while unlocking value for your stakeholders.
 
@@ -90,7 +98,7 @@ Clean Shell Capital Partners`
     name: "Section 363 Stalking Horse / Foreclosure Coordination",
     targetRole: "Legal Counsel",
     subject: (target, contact) => `Inquiry: Stalking Horse Asset Acquisition / UCC Article 9 Coordination (${target.asset.subsidiaryName})`,
-    body: (target, contact) => `Dear ${contact.name},
+    body: (target, contact) => `Dear ${getFirstName(contact.name)},
 
 Our firm focuses on acquiring distressed operating assets out of broken public corporate structures via expedited Section 363 bankruptcy sales and Article 9 secured UCC foreclosures.
 

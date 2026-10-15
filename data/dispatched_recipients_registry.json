@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-10-09T19:58:04.619Z",
+  "updatedAt": "2026-10-15T15:51:08.181Z",
   "description": "Permanent audit log of every email address that has been transmitted to via Apple Mail. Consulted by dispatchGuard to prevent duplicate sends.",
-  "totalUniqueRecipients": 306,
+  "totalUniqueRecipients": 397,
   "recipients": {
     "ricomiller@gmail.com": {
       "email": "ricomiller@gmail.com",
@@ -2942,6 +2942,916 @@
       "count": 2,
       "subjects": [
         "Re: REMINDER: A Hundred Percent focus group is coming up!"
+      ]
+    },
+    "jwhite@leslies.com": {
+      "email": "jwhite@leslies.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "LESL",
+      "subjects": [
+        "CONFIDENTIAL: Leslie's, Inc. (LESL) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Leslie's Poolmart, Inc.)"
+      ]
+    },
+    "sjohnson@leslies.com": {
+      "email": "sjohnson@leslies.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "LESL",
+      "subjects": [
+        "CONFIDENTIAL: Leslie's, Inc. (LESL) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Leslie's Poolmart, Inc.)"
+      ]
+    },
+    "blindquist@leslies.com": {
+      "email": "blindquist@leslies.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "LESL",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Leslie's, Inc. (LESL) — Section 363 Sale / Carve-Out Restructuring Framework (Attn: Benjamin Lindquist, Esq.)"
+      ]
+    },
+    "dweintraub@petrospharma.com": {
+      "email": "dweintraub@petrospharma.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "PTPI",
+      "subjects": [
+        "CONFIDENTIAL: Petros Pharmaceuticals, Inc. (PTPI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Company)"
+      ]
+    },
+    "bharmon@petrospharma.com": {
+      "email": "bharmon@petrospharma.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "PTPI",
+      "subjects": [
+        "CONFIDENTIAL: Petros Pharmaceuticals, Inc. (PTPI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Company)"
+      ]
+    },
+    "robert.jones@fortressnetleasereit.com": {
+      "email": "robert.jones@fortressnetleasereit.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "CIK1966394",
+      "subjects": [
+        "CONFIDENTIAL: Fortress Net Lease REIT (CIK1966394) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (FNLR GP LLC)"
+      ]
+    },
+    "justin.johnson@fortressnetleasereit.com": {
+      "email": "justin.johnson@fortressnetleasereit.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "CIK1966394",
+      "subjects": [
+        "CONFIDENTIAL: Fortress Net Lease REIT (CIK1966394) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (FNLR GP LLC)"
+      ]
+    },
+    "prosenberg@applifedigital.com": {
+      "email": "prosenberg@applifedigital.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "ALDS",
+      "subjects": [
+        "CONFIDENTIAL: APPlife Digital Solutions Inc (ALDS) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Sugar Auto Parts, Inc.)"
+      ]
+    },
+    "mharrison@applifedigital.com": {
+      "email": "mharrison@applifedigital.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "ALDS",
+      "subjects": [
+        "CONFIDENTIAL: APPlife Digital Solutions Inc (ALDS) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Sugar Auto Parts, Inc.)"
+      ]
+    },
+    "mchen@htflawyers.com": {
+      "email": "mchen@htflawyers.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "VIPZ",
+      "subjects": [
+        "CONFIDENTIAL: VIP Play, Inc. (VIPZ) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (OF VIP PLAY, INC.)"
+      ]
+    },
+    "benjamin.smith@vipplay.com": {
+      "email": "benjamin.smith@vipplay.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "VIPZ",
+      "subjects": [
+        "CONFIDENTIAL: VIP Play, Inc. (VIPZ) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (OF VIP PLAY, INC.)"
+      ]
+    },
+    "kevin.evans@vipplay.com": {
+      "email": "kevin.evans@vipplay.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "VIPZ",
+      "subjects": [
+        "CONFIDENTIAL: VIP Play, Inc. (VIPZ) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (OF VIP PLAY, INC.)"
+      ]
+    },
+    "kvassily@ipower.com": {
+      "email": "kvassily@ipower.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "IPW",
+      "subjects": [
+        "CONFIDENTIAL: iPower Inc. (IPW) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Company)"
+      ]
+    },
+    "ahuang@ipower.com": {
+      "email": "ahuang@ipower.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "IPW",
+      "subjects": [
+        "CONFIDENTIAL: iPower Inc. (IPW) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Company)"
+      ]
+    },
+    "tpan@singularityft.com": {
+      "email": "tpan@singularityft.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "SGLY",
+      "subjects": [
+        "CONFIDENTIAL: Singularity Future Technology Ltd. (SGLY) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Sino-Global Shipping New York Inc.)"
+      ]
+    },
+    "timothy.phillips@singularityfuturetechnology.com": {
+      "email": "timothy.phillips@singularityfuturetechnology.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "SGLY",
+      "subjects": [
+        "CONFIDENTIAL: Singularity Future Technology Ltd. (SGLY) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Sino-Global Shipping New York Inc.)"
+      ]
+    },
+    "david.mitchell@singularityfuturetechnology.com": {
+      "email": "david.mitchell@singularityfuturetechnology.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "SGLY",
+      "subjects": [
+        "CONFIDENTIAL: Singularity Future Technology Ltd. (SGLY) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Sino-Global Shipping New York Inc.)"
+      ]
+    },
+    "mmason@karyopharm.com": {
+      "email": "mmason@karyopharm.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "KPTI",
+      "subjects": [
+        "CONFIDENTIAL: Karyopharm Therapeutics Inc. (KPTI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Karyopharm Europe GmbH)"
+      ]
+    },
+    "rrangwala@karyopharm.com": {
+      "email": "rrangwala@karyopharm.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "KPTI",
+      "subjects": [
+        "CONFIDENTIAL: Karyopharm Therapeutics Inc. (KPTI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Karyopharm Europe GmbH)"
+      ]
+    },
+    "mkelly@karyopharm.com": {
+      "email": "mkelly@karyopharm.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "KPTI",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Karyopharm Therapeutics Inc. (KPTI) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Michael Kelly, Esq.)"
+      ]
+    },
+    "christopher@novaminerals.com.au": {
+      "email": "christopher@novaminerals.com.au",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "NVA",
+      "subjects": [
+        "CONFIDENTIAL: Nova Minerals Corp (NVA) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Pty Ltd, an Australian corporation)"
+      ]
+    },
+    "john.campbell@novaminerals.com": {
+      "email": "john.campbell@novaminerals.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "NVA",
+      "subjects": [
+        "CONFIDENTIAL: Nova Minerals Corp (NVA) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Pty Ltd, an Australian corporation)"
+      ]
+    },
+    "brandon.nelson@novaminerals.com": {
+      "email": "brandon.nelson@novaminerals.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "NVA",
+      "subjects": [
+        "CONFIDENTIAL: Nova Minerals Corp (NVA) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Pty Ltd, an Australian corporation)"
+      ]
+    },
+    "pduraibabu@sangamo.com": {
+      "email": "pduraibabu@sangamo.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "SGMOQ",
+      "subjects": [
+        "CONFIDENTIAL: SANGAMO THERAPEUTICS, INC (SGMOQ) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "mvelleca@sangamo.com": {
+      "email": "mvelleca@sangamo.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "SGMOQ",
+      "subjects": [
+        "CONFIDENTIAL: SANGAMO THERAPEUTICS, INC (SGMOQ) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "swolchko@sangamo.com": {
+      "email": "swolchko@sangamo.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "SGMOQ",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: SANGAMO THERAPEUTICS, INC (SGMOQ) — Section 363 Sale / Carve-Out Restructuring Framework (Attn: Scott D. Wolchko, Esq.)"
+      ]
+    },
+    "investor.relations@sangamo.com": {
+      "email": "investor.relations@sangamo.com",
+      "firstSent": "2026-10-14",
+      "lastSent": "2026-10-14",
+      "count": 1,
+      "ticker": "SGMOQ",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: SANGAMO THERAPEUTICS, INC (SGMOQ) — Section 363 Sale / Carve-Out Restructuring Framework (Attn: Sangamo Investor Relations & Legal)"
+      ]
+    },
+    "jwhite@lesl.com": {
+      "email": "jwhite@lesl.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "LESL",
+      "subjects": [
+        "CONFIDENTIAL: Leslie's, Inc. (LESL) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Leslie's Poolmart, Inc.)"
+      ]
+    },
+    "blindquist@lesl.com": {
+      "email": "blindquist@lesl.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "LESL",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Leslie's, Inc. (LESL) — Section 363 Sale / Carve-Out Restructuring Framework (Attn: Benjamin Lindquist, Esq.)"
+      ]
+    },
+    "jody@applifedigital.com": {
+      "email": "jody@applifedigital.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "ALDS",
+      "subjects": [
+        "CONFIDENTIAL: APPlife Digital Solutions Inc (ALDS) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Sugar Auto Parts, Inc.)"
+      ]
+    },
+    "lmacomber@karyopharm.com": {
+      "email": "lmacomber@karyopharm.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "KPTI",
+      "subjects": [
+        "CONFIDENTIAL: Karyopharm Therapeutics Inc. (KPTI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Karyopharm Europe GmbH)"
+      ]
+    },
+    "mmano@karyopharm.com": {
+      "email": "mmano@karyopharm.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "KPTI",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Karyopharm Therapeutics Inc. (KPTI) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Mike Mano, JD)"
+      ]
+    },
+    "craig@novaminerals.com.au": {
+      "email": "craig@novaminerals.com.au",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "NVA",
+      "subjects": [
+        "CONFIDENTIAL: Nova Minerals Corp (NVA) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Pty Ltd, an Australian corporation)"
+      ]
+    },
+    "defranceschi@rlf.com": {
+      "email": "defranceschi@rlf.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "SGMOQ",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: SANGAMO THERAPEUTICS, INC (SGMOQ) — Section 363 Sale / Carve-Out Restructuring Framework (Attn: Daniel J. DeFranceschi, Esq.)"
+      ]
+    },
+    "jmcdonell@lesl.com": {
+      "email": "jmcdonell@lesl.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "LESL",
+      "subjects": [
+        "CONFIDENTIAL: Leslie's, Inc. (LESL) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Leslie's Poolmart, Inc.)"
+      ]
+    },
+    "sjohnson@lesl.com": {
+      "email": "sjohnson@lesl.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "LESL",
+      "subjects": [
+        "CONFIDENTIAL: Leslie's, Inc. (LESL) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Leslie's Poolmart, Inc.)"
+      ]
+    },
+    "lana.reeve@gnln.com": {
+      "email": "lana.reeve@gnln.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "GNLN",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Greenlane Holdings, Inc. (GNLN) — Section 363 Sale / Carve-Out Restructuring Framework (Attn: Lana Reeve)"
+      ]
+    },
+    "mgorenstein@gnln.com": {
+      "email": "mgorenstein@gnln.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "GNLN",
+      "subjects": [
+        "CONFIDENTIAL: Greenlane Holdings, Inc. (GNLN) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Logistics B.V.)"
+      ]
+    },
+    "edward.king@cavitation.com": {
+      "email": "edward.king@cavitation.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "CVAT",
+      "subjects": [
+        "CONFIDENTIAL: Cavitation Technologies, Inc. (CVAT) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "james.allen@cavitation.com": {
+      "email": "james.allen@cavitation.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "CVAT",
+      "subjects": [
+        "CONFIDENTIAL: Cavitation Technologies, Inc. (CVAT) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "nvoloshin@cavitationtechnologies.com": {
+      "email": "nvoloshin@cavitationtechnologies.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "CVAT",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Cavitation Technologies, Inc. (CVAT) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Neil Voloshin)"
+      ]
+    },
+    "alexander.garcia@protopiaglobal.com": {
+      "email": "alexander.garcia@protopiaglobal.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "CIK1959585",
+      "subjects": [
+        "CONFIDENTIAL: Protopia Global Holdings Inc. (CIK1959585) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "timothy.jones@protopiaglobal.com": {
+      "email": "timothy.jones@protopiaglobal.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "CIK1959585",
+      "subjects": [
+        "CONFIDENTIAL: Protopia Global Holdings Inc. (CIK1959585) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "chris.stansbury@lumen.com": {
+      "email": "chris.stansbury@lumen.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "LUMN",
+      "subjects": [
+        "CONFIDENTIAL: Lumen Technologies, Inc. (LUMN) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (LUMEN TECHNOLOGIES, INC.)"
+      ]
+    },
+    "smohammad@lumen.com": {
+      "email": "smohammad@lumen.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "LUMN",
+      "subjects": [
+        "CONFIDENTIAL: Lumen Technologies, Inc. (LUMN) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (LUMEN TECHNOLOGIES, INC.)"
+      ]
+    },
+    "stacey.goff@lumen.com": {
+      "email": "stacey.goff@lumen.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "LUMN",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Lumen Technologies, Inc. (LUMN) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Stacey W. Goff, Esq.)"
+      ]
+    },
+    "morgan.kurk@cambiumnetworks.com": {
+      "email": "morgan.kurk@cambiumnetworks.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "CMBMF",
+      "subjects": [
+        "CONFIDENTIAL: Cambium Networks Corp (CMBMF) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "jacob.sayer@cambiumnetworks.com": {
+      "email": "jacob.sayer@cambiumnetworks.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "CMBMF",
+      "subjects": [
+        "CONFIDENTIAL: Cambium Networks Corp (CMBMF) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "vvivek@cambiumnetworks.com": {
+      "email": "vvivek@cambiumnetworks.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "CMBMF",
+      "subjects": [
+        "CONFIDENTIAL: Cambium Networks Corp (CMBMF) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "sally.rau@cambiumnetworks.com": {
+      "email": "sally.rau@cambiumnetworks.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "CMBMF",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Cambium Networks Corp (CMBMF) — Section 363 Sale / Carve-Out Restructuring Framework (Attn: Sally Rau, Esq.)"
+      ]
+    },
+    "nathan.moore@wilmerhale.com": {
+      "email": "nathan.moore@wilmerhale.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "KPTI",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Karyopharm Therapeutics Inc. (KPTI) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Nathan J. Moore, Esq.)"
+      ]
+    },
+    "jason.hitchcock@greenlane.com": {
+      "email": "jason.hitchcock@greenlane.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "GNLN",
+      "subjects": [
+        "CONFIDENTIAL: Greenlane Holdings, Inc. (GNLN) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Logistics B.V.)"
+      ]
+    },
+    "neil@ctinanotech.com": {
+      "email": "neil@ctinanotech.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "CVAT",
+      "subjects": [
+        "CONFIDENTIAL: Cavitation Technologies, Inc. (CVAT) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "jennifer.hodges@lumen.com": {
+      "email": "jennifer.hodges@lumen.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "LUMN",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Lumen Technologies, Inc. (LUMN) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Jennifer Hodges, Esq.)"
+      ]
+    },
+    "vibhu.vivek@cambiumnetworks.com": {
+      "email": "vibhu.vivek@cambiumnetworks.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "CMBMF",
+      "subjects": [
+        "CONFIDENTIAL: Cambium Networks Corp (CMBMF) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "srinivas@atai.life": {
+      "email": "srinivas@atai.life",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "ATAI",
+      "subjects": [
+        "CONFIDENTIAL: AtaiBeckley Inc. (ATAI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (atai Life Sciences US, Inc.)"
+      ]
+    },
+    "rolando@atai.life": {
+      "email": "rolando@atai.life",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "ATAI",
+      "subjects": [
+        "CONFIDENTIAL: AtaiBeckley Inc. (ATAI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (atai Life Sciences US, Inc.)"
+      ]
+    },
+    "mcohen@winston.com": {
+      "email": "mcohen@winston.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "CMBMF",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Cambium Networks Corp (CMBMF) — Section 363 Sale / Carve-Out Restructuring Framework (Attn: Matthew A. Cohen, Esq.)"
+      ]
+    },
+    "craig.scott@bionenviro.com": {
+      "email": "craig.scott@bionenviro.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "BNET",
+      "subjects": [
+        "CONFIDENTIAL: BION ENVIRONMENTAL TECHNOLOGIES INC (BNET) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "mthompson@bionenviro.com": {
+      "email": "mthompson@bionenviro.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "BNET",
+      "subjects": [
+        "CONFIDENTIAL: BION ENVIRONMENTAL TECHNOLOGIES INC (BNET) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "dbassani@bionenviro.com": {
+      "email": "dbassani@bionenviro.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "BNET",
+      "subjects": [
+        "CONFIDENTIAL: BION ENVIRONMENTAL TECHNOLOGIES INC (BNET) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "gsichenzia@srf.law": {
+      "email": "gsichenzia@srf.law",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "BNET",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: BION ENVIRONMENTAL TECHNOLOGIES INC (BNET) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Gregory Sichenzia, Esq.)"
+      ]
+    },
+    "wendy.davidson@hain.com": {
+      "email": "wendy.davidson@hain.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "HAIN",
+      "subjects": [
+        "CONFIDENTIAL: HAIN CELESTIAL GROUP INC (HAIN) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Acirca, Inc.)"
+      ]
+    },
+    "lee.boyce@hain.com": {
+      "email": "lee.boyce@hain.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "HAIN",
+      "subjects": [
+        "CONFIDENTIAL: HAIN CELESTIAL GROUP INC (HAIN) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Acirca, Inc.)"
+      ]
+    },
+    "cboeckmann@hain.com": {
+      "email": "cboeckmann@hain.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "HAIN",
+      "subjects": [
+        "CONFIDENTIAL: HAIN CELESTIAL GROUP INC (HAIN) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Acirca, Inc.)"
+      ]
+    },
+    "kmeringolo@hain.com": {
+      "email": "kmeringolo@hain.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "HAIN",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: HAIN CELESTIAL GROUP INC (HAIN) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Kristy Meringolo, Esq.)"
+      ]
+    },
+    "jcohen@dlapiper.com": {
+      "email": "jcohen@dlapiper.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "HAIN",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: HAIN CELESTIAL GROUP INC (HAIN) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Joshua Cohen, Esq.)"
+      ]
+    },
+    "bbonar@dalrada.com": {
+      "email": "bbonar@dalrada.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "DHTI",
+      "subjects": [
+        "CONFIDENTIAL: Dalrada Technology Group, Inc. (DHTI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "kmccollum@dalrada.com": {
+      "email": "kmccollum@dalrada.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "DHTI",
+      "subjects": [
+        "CONFIDENTIAL: Dalrada Technology Group, Inc. (DHTI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "tgiles@dalrada.com": {
+      "email": "tgiles@dalrada.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "DHTI",
+      "subjects": [
+        "CONFIDENTIAL: Dalrada Technology Group, Inc. (DHTI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Operating Business Unit)"
+      ]
+    },
+    "dloev@loevlaw.com": {
+      "email": "dloev@loevlaw.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "DHTI",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Dalrada Technology Group, Inc. (DHTI) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: David M. Loev, Esq.)"
+      ]
+    },
+    "david.zaslav@wbd.com": {
+      "email": "david.zaslav@wbd.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "WBD",
+      "subjects": [
+        "CONFIDENTIAL: Warner Bros. Discovery, Inc. (WBD) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (&#34;Zilpzalp&#34; Verm&#246;gensverwaltung GmbH)"
+      ]
+    },
+    "gunnar.wiedenfels@wbd.com": {
+      "email": "gunnar.wiedenfels@wbd.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "WBD",
+      "subjects": [
+        "CONFIDENTIAL: Warner Bros. Discovery, Inc. (WBD) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (&#34;Zilpzalp&#34; Verm&#246;gensverwaltung GmbH)"
+      ]
+    },
+    "bruce.campbell@wbd.com": {
+      "email": "bruce.campbell@wbd.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "WBD",
+      "subjects": [
+        "CONFIDENTIAL: Warner Bros. Discovery, Inc. (WBD) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (&#34;Zilpzalp&#34; Verm&#246;gensverwaltung GmbH)"
+      ]
+    },
+    "savalle.sims@wbd.com": {
+      "email": "savalle.sims@wbd.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "WBD",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Warner Bros. Discovery, Inc. (WBD) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Savalle Sims, Esq.)"
+      ]
+    },
+    "kristy.meringolo@hain.com": {
+      "email": "kristy.meringolo@hain.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "HAIN",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: HAIN CELESTIAL GROUP INC (HAIN) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Kristy Meringolo, Esq.)"
+      ]
+    },
+    "chad.boeckmann@hain.com": {
+      "email": "chad.boeckmann@hain.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "HAIN",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: HAIN CELESTIAL GROUP INC (HAIN) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Chad Boeckmann)"
+      ]
+    },
+    "spagano@bionenviro.com": {
+      "email": "spagano@bionenviro.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "BNET",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: BION ENVIRONMENTAL TECHNOLOGIES INC (BNET) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Steve Pagano)"
+      ]
+    },
+    "nlabovitz@debevoise.com": {
+      "email": "nlabovitz@debevoise.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "WBD",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Warner Bros. Discovery, Inc. (WBD) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: M. Natasha Labovitz, Esq.)"
+      ]
+    },
+    "cscott@bionenviro.com": {
+      "email": "cscott@bionenviro.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "BNET",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: BION ENVIRONMENTAL TECHNOLOGIES INC (BNET) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: S. Craig Scott)"
+      ]
+    },
+    "bill.dillard@dillards.com": {
+      "email": "bill.dillard@dillards.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "DDS",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: DILLARD'S, INC. (DDS) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: William T. Dillard II)"
+      ]
+    },
+    "mhunter@htflawyers.com": {
+      "email": "mhunter@htflawyers.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "VIPZ",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: VIP Play, Inc. (VIPZ) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Mark Hunter, Esq.)"
+      ]
+    },
+    "pwatts@dillards.com": {
+      "email": "pwatts@dillards.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "DDS",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: DILLARD'S, INC. (DDS) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Phillip R. Watts)"
+      ]
+    },
+    "adillard@dillards.com": {
+      "email": "adillard@dillards.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "DDS",
+      "subjects": [
+        "CONFIDENTIAL: DILLARD'S, INC. (DDS) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (DILLARD'S, INC. Operations)"
+      ]
+    },
+    "dworley@dillards.com": {
+      "email": "dworley@dillards.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "DDS",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: DILLARD'S, INC. (DDS) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Dean L. Worley, Esq.)"
+      ]
+    },
+    "dennis.roberts@skydance.com": {
+      "email": "dennis.roberts@skydance.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "SKYD",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Skydance Corp (SKYD) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Dennis Roberts)"
+      ]
+    },
+    "priya.aiyar@wbd.com": {
+      "email": "priya.aiyar@wbd.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "WBD",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Warner Bros. Discovery, Inc. (WBD) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Priya Aiyar, Esq.)"
+      ]
+    },
+    "ryan.ramirez@skydance.com": {
+      "email": "ryan.ramirez@skydance.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "SKYD",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Skydance Corp (SKYD) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Ryan Ramirez)"
+      ]
+    },
+    "thomas.adams@skydance.com": {
+      "email": "thomas.adams@skydance.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "SKYD",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Skydance Corp (SKYD) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Thomas Adams)"
+      ]
+    },
+    "mark.jackson@energytransferlp.com": {
+      "email": "mark.jackson@energytransferlp.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "ET",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Energy Transfer LP (ET) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Mark Jackson)"
+      ]
+    },
+    "raymond.hernandez@energytransferlp.com": {
+      "email": "raymond.hernandez@energytransferlp.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "ET",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Energy Transfer LP (ET) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Raymond Hernandez)"
       ]
     }
   }

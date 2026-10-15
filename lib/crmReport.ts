@@ -111,12 +111,13 @@ export function isDateInPeriod(dateStr: string, period: ReportPeriod, referenceD
 export function buildCrmReport(
   targets: TargetCompany[],
   period: ReportPeriod = "today",
-  referenceDateStr: string = "2026-10-05"
+  referenceDateStr?: string
 ): CrmReportData {
+  const refDate = referenceDateStr || new Date().toISOString().split("T")[0];
   const periodLabels: Record<ReportPeriod, { label: string; range: string }> = {
-    today: { label: "Today (Oct 5, 2026)", range: "2026-10-05" },
-    week: { label: "This Week (Past 7 Days)", range: "2026-09-29 to 2026-10-05" },
-    month: { label: "This Month (Past 30 Days)", range: "2026-09-05 to 2026-10-05" },
+    today: { label: `Today (${refDate})`, range: refDate },
+    week: { label: "This Week (Past 7 Days)", range: "Past 7 Days" },
+    month: { label: "This Month (Past 30 Days)", range: "Past 30 Days" },
     all: { label: "All Time / To Date", range: "All Historical Activities to Date" },
   };
 
@@ -138,7 +139,7 @@ export function buildCrmReport(
 
     // Filter activities
     target.crm.activities.forEach((act) => {
-      if (isDateInPeriod(act.date, period, referenceDateStr)) {
+      if (isDateInPeriod(act.date, period, refDate)) {
         activities.push({
           id: act.id,
           date: act.date,

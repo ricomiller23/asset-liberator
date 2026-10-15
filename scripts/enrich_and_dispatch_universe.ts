@@ -1,3 +1,11 @@
+function getFirstName(fullName: string): string {
+  if (!fullName) return "";
+  let clean = fullName.replace(/,?\s*(Esq\.?|JD|MD|M\.D\.?|Ph\.?D\.?|Jr\.?|Sr\.?|[IVX]+)$/i, "").trim();
+  clean = clean.replace(/^(Dr\.?|Mr\.?|Ms\.?|Mrs\.?)\s+/i, "").trim();
+  const parts = clean.split(/\s+/);
+  return parts[0] || fullName;
+}
+
 import fs from "fs";
 import path from "path";
 import { TargetCompany, ExecutiveContact, CrmActivity, CrmNote } from "../lib/types";
@@ -54,7 +62,7 @@ function generatePersonalizedEmail(target: TargetCompany, recipient: ExecutiveCo
 3. Clean Corporate Parent Preservation: Allow ${company} to retain significant carried equity participation in the carved-out entity while establishing a clean corporate platform unburdened by operating overhead.`;
   }
 
-  const body = `Dear ${recipient.name},
+  const body = `Dear ${getFirstName(recipient.name)},
 
 I hope this message finds you well. I am reaching out to you directly in your capacity as ${recipient.title} for ${company} (${ticker}${target.cik ? `, CIK: ${target.cik}` : ""}).
 

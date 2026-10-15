@@ -326,6 +326,19 @@ export const CrmPipelineView: React.FC<CrmPipelineViewProps> = ({
                                     <span>Log Call</span>
                                   </button>
                                 </div>
+                                {primaryContact.emailDispatched ? (
+                                  <div className="mt-2 flex items-center justify-between rounded bg-emerald-950/60 border border-emerald-500/30 px-2 py-1 text-[9px] font-mono text-emerald-300">
+                                    <span className="flex items-center space-x-1">
+                                      <span className="h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                                      <span className="font-bold">Emailed {primaryContact.emailDispatched.date}</span>
+                                    </span>
+                                    <span className="text-stone-400 truncate max-w-[100px]">ricomiller@gmail.com</span>
+                                  </div>
+                                ) : t.crm.lastContactDate ? (
+                                  <div className="mt-1.5 text-[9px] font-mono text-stone-400">
+                                    Last Touch: {t.crm.lastContactDate}
+                                  </div>
+                                ) : null}
                               </>
                             )}
                           </div>
@@ -492,13 +505,20 @@ export const CrmPipelineView: React.FC<CrmPipelineViewProps> = ({
                               <Phone className="h-3 w-3 text-stone-500" />
                               <span>{primaryContact.phone}</span>
                             </a>
-                            <a
-                              href={`mailto:${primaryContact.email}`}
-                              className="flex items-center space-x-1 text-stone-400 hover:text-cyan-300 truncate max-w-[160px]"
-                            >
-                              <Mail className="h-3 w-3 text-stone-500" />
-                              <span>{primaryContact.email}</span>
-                            </a>
+                            <div className="flex items-center space-x-1.5">
+                              <a
+                                href={`mailto:${primaryContact.email}`}
+                                className="flex items-center space-x-1 text-stone-400 hover:text-cyan-300 truncate max-w-[140px]"
+                              >
+                                <Mail className="h-3 w-3 text-stone-500" />
+                                <span>{primaryContact.email}</span>
+                              </a>
+                              {primaryContact.emailDispatched && (
+                                <span className="rounded bg-emerald-500/20 px-1 py-0.2 text-[8px] font-mono font-bold text-emerald-300 border border-emerald-500/30 shrink-0" title={`Sent ${primaryContact.emailDispatched.date}: ${primaryContact.emailDispatched.subject}`}>
+                                  SENT
+                                </span>
+                              )}
+                            </div>
                           </div>
                         )}
                       </td>

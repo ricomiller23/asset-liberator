@@ -25,24 +25,86 @@ export function mergeSeedAndIngestedTargets(
   // 2. Ingested records added or attached
   for (const ing of ingested) {
     const norm = normalizeCik(ing.cik);
-    const key = norm ? `cik-${norm}` : ing.id;
+    let key = norm ? `cik-${norm}` : ing.id;
 
-    const existingSeed = byKey.get(key);
+    let existingSeed = byKey.get(key);
+    if (!existingSeed && ing.ticker) {
+      for (const [k, v] of byKey.entries()) {
+        if (v.ticker && v.ticker.toUpperCase() === ing.ticker.toUpperCase()) {
+          existingSeed = v;
+          key = k;
+          break;
+        }
+      }
+    }
+
     if (existingSeed) {
-      // Seed wins, but append ingested triggers/signals
+      // Seed wins for verified SEC thesis gates & financials, but MERGE triggers, signals, contacts, and CRM
       const mergedTriggers = Array.from(
         new Set([...existingSeed.vehicleDistress.secTriggers, ...(ing.vehicleDistress.secTriggers || [])])
       );
       const mergedSignals = Array.from(
         new Set([...(existingSeed.signals || []), ...(ing.signals || [])])
       );
+
+      // Merge CRM activities (ingested activities first)
+      const existingActivities = existingSeed.crm?.activities || [];
+      const ingestedActivities = ing.crm?.activities || [];
+      const seenActSummaries = new Set<string>();
+      const mergedActivities = [...ingestedActivities, ...existingActivities].filter((act) => {
+        const k = `${act.date}-${act.summary}`;
+        if (seenActSummaries.has(k)) return false;
+        seenActSummaries.add(k);
+        return true;
+      });
+
+      // Merge CRM notes
+      const existingNotes = existingSeed.crm?.notes || [];
+      const ingestedNotes = ing.crm?.notes || [];
+      const seenNoteTexts = new Set<string>();
+      const mergedNotes = [...ingestedNotes, ...existingNotes].filter((n) => {
+        const k = `${n.date}-${n.text}`;
+        if (seenNoteTexts.has(k)) return false;
+        seenNoteTexts.add(k);
+        return true;
+      });
+
+      // Merge Stage
+      const stage = (ing.crm?.stage && ing.crm.stage !== "new")
+        ? ing.crm.stage
+        : (existingSeed.crm?.stage || "new");
+
+      // Merge lastContactDate
+      const ingDate = ing.crm?.lastContactDate || "";
+      const seedDate = existingSeed.crm?.lastContactDate || "";
+      const lastContactDate = (ingDate && ingDate > seedDate) ? ingDate : (seedDate || ingDate);
+
+      // Merge Contacts
+      const ingContacts = ing.contacts || [];
+      const seedContacts = existingSeed.contacts || [];
+      const mergedContacts = [...ingContacts];
+      for (const sc of seedContacts) {
+        if (!mergedContacts.some(c => (c.email && sc.email && c.email.toLowerCase() === sc.email.toLowerCase()) || c.name.toLowerCase() === sc.name.toLowerCase())) {
+          mergedContacts.push(sc);
+        }
+      }
+
       byKey.set(key, {
         ...existingSeed,
+        contacts: mergedContacts.length > 0 ? mergedContacts : existingSeed.contacts,
         vehicleDistress: {
           ...existingSeed.vehicleDistress,
           secTriggers: mergedTriggers,
         },
         signals: mergedSignals,
+        crm: {
+          stage,
+          priority: existingSeed.crm?.priority || ing.crm?.priority || "medium",
+          notes: mergedNotes,
+          activities: mergedActivities,
+          lastContactDate,
+          nextFollowUpDate: ing.crm?.nextFollowUpDate || existingSeed.crm?.nextFollowUpDate,
+        },
       });
     } else {
       byKey.set(key, { ...ing });

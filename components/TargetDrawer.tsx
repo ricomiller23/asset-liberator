@@ -486,6 +486,21 @@ export const TargetDrawer: React.FC<TargetDrawerProps> = ({
                       {c.roleSummary}
                     </p>
 
+                    {c.emailDispatched && (
+                      <div className="mt-2 rounded-lg border border-emerald-500/40 bg-emerald-950/40 p-2 text-[10px]">
+                        <div className="flex items-center justify-between text-emerald-300 font-bold mb-0.5">
+                          <span className="flex items-center space-x-1.5">
+                            <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                            <span className="font-mono">OUTREACH DELIVERED ({c.emailDispatched.date})</span>
+                          </span>
+                          <span className="text-[9px] text-stone-400 font-mono">From: {c.emailDispatched.account}</span>
+                        </div>
+                        <div className="text-stone-300 font-mono truncate text-[9px]" title={c.emailDispatched.subject}>
+                          Subject: "{c.emailDispatched.subject}"
+                        </div>
+                      </div>
+                    )}
+
                     <div className="flex flex-wrap items-center justify-between gap-2 pt-2 border-t border-stone-850 text-[11px] font-mono text-stone-300">
                       <div className="flex flex-wrap items-center gap-3">
                         <div className="flex items-center space-x-1.5">
@@ -564,7 +579,7 @@ export const TargetDrawer: React.FC<TargetDrawerProps> = ({
                 {target.crm.activities.map((a) => (
                   <div key={a.id} className="flex items-center justify-between rounded-lg bg-stone-950/60 px-3 py-2 text-[11px] border border-stone-850">
                     <span className="text-stone-400">
-                      <strong className="text-stone-300 font-mono uppercase">[{a.type}]</strong> {a.summary}
+                      <strong className={`font-mono uppercase ${a.type === "email" ? "text-emerald-400 font-bold" : "text-stone-300"}`}>[{a.type}]</strong> {a.summary}
                     </span>
                     <span className="text-[10px] text-stone-500 font-mono">{a.date}</span>
                   </div>
