@@ -17,71 +17,173 @@ function getFirstName(fullName) {
 
 // Researched verified direct replacement directory from SEC filings, state bars, OTC disclosures, and corporate registries
 const RESEARCHED_REPLACEMENTS = {
-  // WBD - Warner Bros. Discovery
-  'savalle.sims@wbd.com': {
-    name: 'Priya Aiyar, Esq.',
-    title: 'Chief Legal Officer',
-    email: 'priya.aiyar@wbd.com',
-    source: 'Warner Bros. Discovery SEC Disclosures & Executive Leadership Roster'
+  "savalle.sims@wbd.com": {
+    "ticker": "WBD",
+    "name": "Priya Aiyar, Esq.",
+    "title": "Chief Legal Officer",
+    "email": "priya.aiyar@wbd.com",
+    "source": "Warner Bros. Discovery SEC Disclosures & Executive Leadership Roster"
   },
-  // BNET - Bion Environmental Technologies
-  'craig.scott@bionenviro.com': {
-    name: 'S. Craig Scott',
-    title: 'Chief Executive Officer & Director of Communications',
-    email: 'cscott@bionenviro.com',
-    source: 'SEC EDGAR Form 10-K & BNET Official Corporate Communications'
+  "craig.scott@bionenviro.com": {
+    "ticker": "BNET",
+    "name": "S. Craig Scott",
+    "title": "Chief Executive Officer & Director of Communications",
+    "email": "cscott@bionenviro.com",
+    "source": "SEC EDGAR Form 10-K & BNET Official Corporate Communications"
   },
-  'mthompson@bionenviro.com': {
-    name: 'Steve Pagano',
-    title: 'Chief Technology Officer',
-    email: 'spagano@bionenviro.com',
-    source: 'BNET Executive Leadership Team Disclosures'
+  "mthompson@bionenviro.com": {
+    "ticker": "BNET",
+    "name": "Steve Pagano",
+    "title": "Chief Technology Officer",
+    "email": "spagano@bionenviro.com",
+    "source": "BNET Executive Leadership Team Disclosures"
   },
-  'dbassani@bionenviro.com': {
-    name: 'Jeremy Rowland',
-    title: 'Chief Operating Officer & VP of Renewables',
-    email: 'jrowland@bionenviro.com',
-    source: 'BNET Executive Management & Commercialization Filings'
+  "dbassani@bionenviro.com": {
+    "ticker": "BNET",
+    "name": "Jeremy Rowland",
+    "title": "Chief Operating Officer & VP of Renewables",
+    "email": "jrowland@bionenviro.com",
+    "source": "BNET Executive Management & Commercialization Filings"
   },
-  // CMBMF - Cambium Networks
-  'mcohen@winston.com': {
-    name: 'Sally Rau, Esq.',
-    title: 'General Counsel & Chief Legal Officer',
-    email: 'sally.rau@cambiumnetworks.com',
-    source: 'Cambium Networks Corp SEC Form 10-K & Executive Leadership Disclosures'
+  "mcohen@winston.com": {
+    "ticker": "CMBMF",
+    "name": "Sally Rau, Esq.",
+    "title": "General Counsel & Chief Legal Officer",
+    "email": "sally.rau@cambiumnetworks.com",
+    "source": "Cambium Networks Corp SEC Form 10-K & Executive Leadership Disclosures"
   },
-  // HAIN - The Hain Celestial Group
-  'cboeckmann@hain.com': {
-    name: 'Chad Boeckmann',
-    title: 'Vice President & Chief Accounting Officer',
-    email: 'chad.boeckmann@hain.com',
-    source: 'SEC EDGAR Form 10-K / Hain Celestial Executive Roster'
+  "cboeckmann@hain.com": {
+    "ticker": "HAIN",
+    "name": "Lee A. Boyce",
+    "title": "Executive Vice President & Chief Financial Officer",
+    "email": "lee.boyce@hain.com",
+    "source": "SEC EDGAR Form 10-K & Hain Celestial Executive Leadership Disclosures"
   },
-  'kmeringolo@hain.com': {
-    name: 'Kristy Meringolo, Esq.',
-    title: 'Chief Legal & Corporate Affairs Officer & Secretary',
-    email: 'kristy.meringolo@hain.com',
-    source: 'SEC EDGAR Form 10-K / Hain Celestial Executive Leadership'
+  "chad.boeckmann@hain.com": {
+    "ticker": "HAIN",
+    "name": "Lee A. Boyce",
+    "title": "Executive Vice President & Chief Financial Officer",
+    "email": "lee.boyce@hain.com",
+    "source": "SEC EDGAR Form 10-K & Hain Celestial Executive Leadership Disclosures"
   },
-  'jcohen@dlapiper.com': {
-    name: 'Kristy Meringolo, Esq.',
-    title: 'Chief Legal & Corporate Affairs Officer & Secretary',
-    email: 'kristy.meringolo@hain.com',
-    source: 'Hain Celestial Executive Legal Leadership'
+  "kmeringolo@hain.com": {
+    "ticker": "HAIN",
+    "name": "Kristy Meringolo, Esq.",
+    "title": "Chief Legal & Corporate Affairs Officer & Secretary",
+    "email": "kristy.meringolo@hain.com",
+    "source": "SEC EDGAR Form 10-K / Hain Celestial Executive Leadership"
   },
-  // PTPI - Petros Pharmaceuticals
-  'bharmon@petrospharma.com': {
-    name: 'Fady Boctor',
-    title: 'President & Chief Commercial Officer',
-    email: 'fboctor@petrospharma.com',
-    source: 'Petros Pharmaceuticals SEC EDGAR Form 10-K & Corporate Officer Roster'
+  "jcohen@dlapiper.com": {
+    "ticker": "HAIN",
+    "name": "Kristy Meringolo, Esq.",
+    "title": "Chief Legal & Corporate Affairs Officer & Secretary",
+    "email": "kristy.meringolo@hain.com",
+    "source": "Hain Celestial Executive Legal Leadership"
   },
-  // VIPZ - VIP Play, Inc.
-  'mchen@htflawyers.com': {
-    name: 'Mark Hunter, Esq.',
-    title: 'Founding Partner & Securities Counsel',
-    email: 'mhunter@htflawyers.com',
-    source: 'The Florida Bar Directory & SEC EDGAR Hunter Taubman Fischer & Li LLC Filings'
+  "bharmon@petrospharma.com": {
+    "ticker": "PTPI",
+    "name": "Fady Boctor",
+    "title": "President & Chief Commercial Officer",
+    "email": "fboctor@petrospharma.com",
+    "source": "Petros Pharmaceuticals SEC EDGAR Form 10-K & Corporate Officer Roster"
+  },
+  "dworley@dillards.com": {
+    "ticker": "DDS",
+    "name": "Dean L. Worley, Esq.",
+    "title": "Vice President, General Counsel & Corporate Secretary",
+    "email": "dean.worley@dillards.com",
+    "source": "Dillard's, Inc. Corporate Governance Disclosures & Arkansas Bar Directory"
+  },
+  "adillard@dillards.com": {
+    "ticker": "DDS",
+    "name": "Alex Dillard",
+    "title": "President & Director",
+    "email": "alex.dillard@dillards.com",
+    "source": "Dillard's, Inc. SEC Form 10-K & Executive Directory"
+  },
+  "pwatts@dillards.com": {
+    "ticker": "DDS",
+    "name": "Phillip R. Watts",
+    "title": "Senior Vice President, Co-Principal Financial Officer",
+    "email": "phillip.watts@dillards.com",
+    "source": "Dillard's, Inc. SEC Form 10-K & Executive Directory"
+  },
+  "bill.entwistle@barinthusbio.com": {
+    "ticker": "BRNS",
+    "name": "William Enright",
+    "title": "Chief Executive Officer",
+    "email": "bill.enright@barinthusbio.com",
+    "source": "Barinthus Biotherapeutics plc SEC Form 20-F & Corporate Officer Roster"
+  },
+  "gdixon@barinthusbio.com": {
+    "ticker": "BRNS",
+    "name": "William Enright",
+    "title": "Chief Executive Officer",
+    "email": "bill.enright@barinthusbio.com",
+    "source": "Barinthus Biotherapeutics plc SEC Form 20-F & Corporate Officer Roster"
+  },
+  "tlambe@barinthusbio.com": {
+    "ticker": "BRNS",
+    "name": "William Enright",
+    "title": "Chief Executive Officer",
+    "email": "bill.enright@barinthusbio.com",
+    "source": "Barinthus Biotherapeutics plc SEC Form 20-F & Corporate Officer Roster"
+  },
+  "gmartinez@goodwinlaw.com": {
+    "ticker": "BRNS",
+    "name": "Robert Puopolo, Esq.",
+    "title": "Partner, Life Sciences & Corporate Governance",
+    "email": "rpuopolo@goodwinlaw.com",
+    "source": "Goodwin Procter LLP / Barinthus Biotherapeutics SEC Legal Counsel Roster"
+  },
+  "jerry.thomas@usacompressionpartnerslp.com": {
+    "ticker": "USAC",
+    "name": "Christopher W. Porter, Esq.",
+    "title": "Senior Vice President, General Counsel & Secretary",
+    "email": "cporter@usacompression.com",
+    "source": "USA Compression Partners, LP SEC Form 10-K & Executive Directory"
+  },
+  "jacob.martinez@usacompressionpartnerslp.com": {
+    "ticker": "USAC",
+    "name": "Christopher M. Paulsen",
+    "title": "Senior Vice President, Chief Financial Officer & Treasurer",
+    "email": "cpaulsen@usacompression.com",
+    "source": "USA Compression Partners, LP SEC Form 10-K & Executive Directory"
+  },
+  "william.garcia@usacompressionpartnerslp.com": {
+    "ticker": "USAC",
+    "name": "Christopher W. Porter, Esq.",
+    "title": "Senior Vice President, General Counsel & Secretary",
+    "email": "cporter@usacompression.com",
+    "source": "USA Compression Partners, LP SEC Form 10-K & Executive Directory"
+  },
+  "dennis.roberts@skydance.com": {
+    "ticker": "SKYD",
+    "name": "Makan Delrahim, Esq.",
+    "title": "Chief Legal Officer & President of Global Corporate Affairs",
+    "email": "makan.delrahim@paramount.com",
+    "source": "Paramount Skydance Corporation Executive Legal Disclosures & SEC Filings"
+  },
+  "ryan.ramirez@skydance.com": {
+    "ticker": "SKYD",
+    "name": "Makan Delrahim, Esq.",
+    "title": "Chief Legal Officer & President of Global Corporate Affairs",
+    "email": "makan.delrahim@paramount.com",
+    "source": "Paramount Skydance Corporation Executive Legal Disclosures & SEC Filings"
+  },
+  "thomas.adams@skydance.com": {
+    "ticker": "SKYD",
+    "name": "Makan Delrahim, Esq.",
+    "title": "Chief Legal Officer & President of Global Corporate Affairs",
+    "email": "makan.delrahim@paramount.com",
+    "source": "Paramount Skydance Corporation Executive Legal Disclosures & SEC Filings"
+  },
+  "mchen@htflawyers.com": {
+    "ticker": "VIPZ",
+    "name": "Mark Hunter, Esq.",
+    "title": "Founding Partner & Securities Counsel",
+    "email": "mhunter@htflawyers.com",
+    "source": "The Florida Bar Directory & SEC EDGAR Hunter Taubman Fischer & Li LLC Filings"
   }
 };
 
@@ -209,27 +311,40 @@ function resolveAndResendBounces(execute = false) {
 
   const resolutionQueue = [];
 
+  const seenBouncedEmails = new Set();
   for (const b of detectedBounces) {
     const bouncedEmail = b.recipient;
-    
-    // Find matching target and contact
-    for (const t of targets) {
-      const contacts = t.contacts || [];
-      const c = contacts.find(item => (item.email || '').toLowerCase().trim() === bouncedEmail);
-      if (c) {
-        // We found a target contact that bounced!
-        const replacement = RESEARCHED_REPLACEMENTS[bouncedEmail];
-        resolutionQueue.push({
-          ticker: t.ticker,
-          company: t.name,
-          target: t,
-          bouncedContact: c,
-          bouncedEmail,
-          bounceReason: b.reason,
-          replacement: replacement || null
-        });
-        break;
+    if (seenBouncedEmails.has(bouncedEmail)) continue;
+    seenBouncedEmails.add(bouncedEmail);
+
+    const replacement = RESEARCHED_REPLACEMENTS[bouncedEmail];
+    let matchedTarget = null;
+    let matchedContact = null;
+
+    if (replacement && replacement.ticker) {
+      matchedTarget = targets.find(t => t.ticker === replacement.ticker);
+      matchedContact = (matchedTarget && matchedTarget.contacts && matchedTarget.contacts.find(item => (item.email || '').toLowerCase().trim() === bouncedEmail)) || { name: replacement.name, email: bouncedEmail };
+    } else {
+      for (const t of targets) {
+        const c = (t.contacts || []).find(item => (item.email || '').toLowerCase().trim() === bouncedEmail);
+        if (c) {
+          matchedTarget = t;
+          matchedContact = c;
+          break;
+        }
       }
+    }
+
+    if (matchedTarget) {
+      resolutionQueue.push({
+        ticker: matchedTarget.ticker,
+        company: matchedTarget.name,
+        target: matchedTarget,
+        bouncedContact: matchedContact,
+        bouncedEmail,
+        bounceReason: b.reason,
+        replacement: replacement || null
+      });
     }
   }
 

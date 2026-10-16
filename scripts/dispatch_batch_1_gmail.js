@@ -49,7 +49,19 @@ const BANNED_PATTERNS = [
   /^hello([._-].*)?$/i,
   /^compliance([._-].*)?$/i,
   /^governance([._-].*)?$/i,
-  /^secretary([._-].*)?$/i
+  /^secretary([._-].*)?$/i,
+  /^cfo([._-].*)?$/i,
+  /^ceo([._-].*)?$/i,
+  /^coo([._-].*)?$/i,
+  /^cto([._-].*)?$/i,
+  /^clo([._-].*)?$/i,
+  /^gc([._-].*)?$/i,
+  /^cmo([._-].*)?$/i,
+  /^cro([._-].*)?$/i,
+  /^president([._-].*)?$/i,
+  /^chair([._-].*)?$/i,
+  /^board([._-].*)?$/i,
+  /^director([._-].*)?$/i
 ];
 
 function isGenericEmail(prefix) {
@@ -60,7 +72,7 @@ const BANNED_PREFIXES = new Set([
   'info', 'contact', 'restructuring', 'support', 'legal', 'sales',
   'admin', 'ir', 'investor', 'investors', 'management', 'corp',
   'team', 'help', 'billing', 'press', 'media', 'firm', 'office',
-  'general', 'inquiries', 'hello'
+  'general', 'inquiries', 'hello', 'cfo', 'ceo', 'coo', 'cto', 'clo', 'gc', 'cmo', 'cro', 'president', 'chair', 'board', 'director', 'directors'
 ]);
 
 function validateSafetyGuard(email) {

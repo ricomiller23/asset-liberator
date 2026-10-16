@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-10-15T15:51:08.181Z",
+  "updatedAt": "2026-10-16T21:08:47.794Z",
   "description": "Permanent audit log of every email address that has been transmitted to via Apple Mail. Consulted by dispatchGuard to prevent duplicate sends.",
-  "totalUniqueRecipients": 397,
+  "totalUniqueRecipients": 431,
   "recipients": {
     "ricomiller@gmail.com": {
       "email": "ricomiller@gmail.com",
@@ -3852,6 +3852,346 @@
       "ticker": "ET",
       "subjects": [
         "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Energy Transfer LP (ET) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Raymond Hernandez)"
+      ]
+    },
+    "jason.anderson@energytransferlp.com": {
+      "email": "jason.anderson@energytransferlp.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "ET",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Energy Transfer LP (ET) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Jason Anderson)"
+      ]
+    },
+    "bill.entwistle@barinthusbio.com": {
+      "email": "bill.entwistle@barinthusbio.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "BRNS",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Barinthus Biotherapeutics plc. (BRNS) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: William Entwistle)"
+      ]
+    },
+    "gdixon@barinthusbio.com": {
+      "email": "gdixon@barinthusbio.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "BRNS",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Barinthus Biotherapeutics plc. (BRNS) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Graham Dixon)"
+      ]
+    },
+    "tlambe@barinthusbio.com": {
+      "email": "tlambe@barinthusbio.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "BRNS",
+      "subjects": [
+        "CONFIDENTIAL: Barinthus Biotherapeutics plc. (BRNS) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Barinthus Biotherapeutics plc. Operations)"
+      ]
+    },
+    "gmartinez@goodwinlaw.com": {
+      "email": "gmartinez@goodwinlaw.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "BRNS",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Barinthus Biotherapeutics plc. (BRNS) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Gilbert G. Martinez, Esq.)"
+      ]
+    },
+    "jerry.thomas@usacompressionpartnerslp.com": {
+      "email": "jerry.thomas@usacompressionpartnerslp.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "USAC",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: USA Compression Partners, LP (USAC) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Jerry Thomas)"
+      ]
+    },
+    "jacob.martinez@usacompressionpartnerslp.com": {
+      "email": "jacob.martinez@usacompressionpartnerslp.com",
+      "firstSent": "2026-10-15",
+      "lastSent": "2026-10-15",
+      "count": 1,
+      "ticker": "USAC",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: USA Compression Partners, LP (USAC) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Jacob Martinez)"
+      ]
+    },
+    "alex.dillard@dillards.com": {
+      "email": "alex.dillard@dillards.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "DDS",
+      "subjects": [
+        "CONFIDENTIAL: DILLARD'S, INC. (DDS) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (DILLARD'S, INC. Operations)"
+      ]
+    },
+    "phillip.watts@dillards.com": {
+      "email": "phillip.watts@dillards.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "DDS",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: DILLARD'S, INC. (DDS) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Phillip R. Watts)"
+      ]
+    },
+    "dean.worley@dillards.com": {
+      "email": "dean.worley@dillards.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "DDS",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: DILLARD'S, INC. (DDS) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Dean L. Worley, Esq.)"
+      ]
+    },
+    "makan.delrahim@paramount.com": {
+      "email": "makan.delrahim@paramount.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "SKYD",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Skydance Corp (SKYD) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Makan Delrahim, Esq.)"
+      ]
+    },
+    "bill.enright@barinthusbio.com": {
+      "email": "bill.enright@barinthusbio.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "BRNS",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Barinthus Biotherapeutics plc. (BRNS) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: William Enright)"
+      ]
+    },
+    "rpuopolo@goodwinlaw.com": {
+      "email": "rpuopolo@goodwinlaw.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "BRNS",
+      "subjects": [
+        "CONFIDENTIAL: Barinthus Biotherapeutics plc. (BRNS) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Barinthus Biotherapeutics plc. Operations)"
+      ]
+    },
+    "mdetoy@goodwinlaw.com": {
+      "email": "mdetoy@goodwinlaw.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "BRNS",
+      "subjects": [
+        "CONFIDENTIAL: Barinthus Biotherapeutics plc. (BRNS) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Barinthus Biotherapeutics plc. Operations)"
+      ]
+    },
+    "cporter@usacompression.com": {
+      "email": "cporter@usacompression.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "USAC",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: USA Compression Partners, LP (USAC) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Christopher W. Porter, Esq.)"
+      ]
+    },
+    "cpaulsen@usacompression.com": {
+      "email": "cpaulsen@usacompression.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "USAC",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: USA Compression Partners, LP (USAC) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Christopher M. Paulsen)"
+      ]
+    },
+    "mhawkins@transcodetherapeutics.com": {
+      "email": "mhawkins@transcodetherapeutics.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "RNAZ",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Transcode Therapeutics, Inc. (RNAZ) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Michael Hawkins)"
+      ]
+    },
+    "tfitzgerald@transcodetherapeutics.com": {
+      "email": "tfitzgerald@transcodetherapeutics.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "RNAZ",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Transcode Therapeutics, Inc. (RNAZ) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Thomas A. Fitzgerald)"
+      ]
+    },
+    "zmedarova@transcodetherapeutics.com": {
+      "email": "zmedarova@transcodetherapeutics.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "RNAZ",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Transcode Therapeutics, Inc. (RNAZ) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Zdravka Medarova, Ph.D.)"
+      ]
+    },
+    "eric.wilson@brightlineinteractivenv.com": {
+      "email": "eric.wilson@brightlineinteractivenv.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "BTLN",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Brightline Interactive, Inc./NV (BTLN) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Eric Wilson)"
+      ]
+    },
+    "matthew.davis@brightlineinteractivenv.com": {
+      "email": "matthew.davis@brightlineinteractivenv.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "BTLN",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Brightline Interactive, Inc./NV (BTLN) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Matthew Davis)"
+      ]
+    },
+    "frank.brown@brightlineinteractivenv.com": {
+      "email": "frank.brown@brightlineinteractivenv.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "BTLN",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Brightline Interactive, Inc./NV (BTLN) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Frank Brown)"
+      ]
+    },
+    "ian@zeoscientifix.com": {
+      "email": "ian@zeoscientifix.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "ZEOX",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Zeo ScientifiX, Inc. (ZEOX) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Ian Bothwell)"
+      ]
+    },
+    "dsmith@zeoscientifix.com": {
+      "email": "dsmith@zeoscientifix.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "ZEOX",
+      "subjects": [
+        "CONFIDENTIAL: Zeo ScientifiX, Inc. (ZEOX) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Zeo ScientifiX, Inc. Operations)"
+      ]
+    },
+    "bmcdonald@mcdonaldlaw.com": {
+      "email": "bmcdonald@mcdonaldlaw.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "ZEOX",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Zeo ScientifiX, Inc. (ZEOX) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Brian McDonald, Esq.)"
+      ]
+    },
+    "steven.miller@inflectionpointacquisitionv.com": {
+      "email": "steven.miller@inflectionpointacquisitionv.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "IPEX",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Inflection Point Acquisition Corp. V (IPEX) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Steven Miller)"
+      ]
+    },
+    "dennis.williams@inflectionpointacquisitionv.com": {
+      "email": "dennis.williams@inflectionpointacquisitionv.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "IPEX",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Inflection Point Acquisition Corp. V (IPEX) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Dennis Williams)"
+      ]
+    },
+    "mbison@goodwinlaw.com": {
+      "email": "mbison@goodwinlaw.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "RNAZ",
+      "subjects": [
+        "CONFIDENTIAL: TransCode Therapeutics (RNAZ) — Subsidiary Carve-Out & Patent Recapitalization Proposal (Attn: Michael Bison, Esq.)"
+      ]
+    },
+    "zmedarova@mgh.harvard.edu": {
+      "email": "zmedarova@mgh.harvard.edu",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "RNAZ",
+      "subjects": [
+        "CONFIDENTIAL / RESEARCH COLLABORATION: TransCode Therapeutics (RNAZ) — Dedicated Clinical Development Capital & Patent Recapitalization"
+      ]
+    },
+    "cmurillo@hselaw.com": {
+      "email": "cmurillo@hselaw.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "BTLN",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Brightline Interactive, Inc. (BTLN) — Consensual Carveout / Restructuring Framework (Attn: Christopher Murillo, Esq.)"
+      ]
+    },
+    "tyler@brightlineinteractive.com": {
+      "email": "tyler@brightlineinteractive.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "BTLN",
+      "subjects": [
+        "CONFIDENTIAL: Brightline Interactive (BTLN) — Dedicated Growth Capital & Subsidiary Recapitalization Proposal"
+      ]
+    },
+    "joel.rubinstein@whitecase.com": {
+      "email": "joel.rubinstein@whitecase.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "IPEX",
+      "subjects": [
+        "CONFIDENTIAL: Inflection Point Acquisition (IPEX) — Special Situations Carve-Out Capital & Sponsor Alignment Framework"
+      ]
+    },
+    "bgrimaud@theravance.com": {
+      "email": "bgrimaud@theravance.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "TBPH",
+      "subjects": [
+        "CONFIDENTIAL: Theravance Biopharma (TBPH) — Post-Merger Subsidiary Asset Monetization & Commercial Portfolio Framework"
+      ]
+    },
+    "rfarnum@theravance.com": {
+      "email": "rfarnum@theravance.com",
+      "firstSent": "2026-10-16",
+      "lastSent": "2026-10-16",
+      "count": 1,
+      "ticker": "TBPH",
+      "subjects": [
+        "CONFIDENTIAL: Theravance Biopharma (TBPH) — Commercial Asset Monetization & Dedicated Capital Framework"
       ]
     }
   }

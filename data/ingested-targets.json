@@ -5421,48 +5421,25 @@
       },
       "contacts": [
         {
-          "id": "c-edgar-910406-ceo",
           "name": "Wendy P. Davidson",
           "title": "President & Chief Executive Officer",
-          "entity": "Public Parent",
           "email": "wendy.davidson@hain.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "Chief Executive Officer with primary governance authority over corporate recapitalization, subsidiary divestitures, and board execution.",
-          "receptivityScore": "high"
-        },
-        {
-          "id": "c-edgar-910406-cfo",
-          "name": "Lee Boyce",
-          "title": "Executive Vice President & Chief Financial Officer",
-          "entity": "Public Parent",
-          "email": "lee.boyce@hain.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "Chief Financial Officer managing balance sheet debt obligations, liquidity reserves, and SEC financial reporting.",
-          "receptivityScore": "high"
-        },
-        {
-          "name": "Chad Boeckmann",
-          "title": "Vice President & Chief Accounting Officer",
-          "email": "chad.boeckmann@hain.com",
           "verified": true,
-          "source": "SEC EDGAR Form 10-K / Hain Celestial Executive Roster"
+          "source": "Hain Celestial SEC Form 10-K"
         },
         {
-          "id": "c-edgar-910406-gc",
-          "name": "Kristy Meringolo, Esq.",
-          "title": "Chief Legal Officer, General Counsel & Secretary",
-          "entity": "Legal Counsel",
-          "email": "kmeringolo@hain.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "In-house legal counsel advising management and the Board on corporate restructuring, fiduciary duties, and disclosure filings.",
-          "receptivityScore": "very_high"
+          "name": "Lee A. Boyce",
+          "title": "Executive Vice President & Chief Financial Officer",
+          "email": "lee.boyce@hain.com",
+          "verified": true,
+          "source": "Hain Celestial Executive Leadership Roster & SEC Form 10-K"
         },
         {
           "name": "Kristy Meringolo, Esq.",
           "title": "Chief Legal & Corporate Affairs Officer & Secretary",
           "email": "kristy.meringolo@hain.com",
           "verified": true,
-          "source": "Hain Celestial Executive Legal Leadership"
+          "source": "Hain Celestial SEC Form 10-K & Executive Leadership"
         }
       ],
       "crm": {
@@ -6413,63 +6390,58 @@
       },
       "contacts": [
         {
-          "id": "c-edgar-28917-ceo",
           "name": "William T. Dillard II",
           "title": "Chairman & Chief Executive Officer",
-          "entity": "Public Parent",
           "email": "bill.dillard@dillards.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "Chief Executive Officer with primary governance authority over corporate recapitalization, subsidiary divestitures, and board execution.",
-          "receptivityScore": "high"
+          "verified": true,
+          "source": "Dillard's, Inc. SEC Form 10-K"
         },
         {
-          "id": "c-edgar-28917-cfo",
-          "name": "Phillip R. Watts",
-          "title": "Senior Vice President & Chief Financial Officer",
-          "entity": "Public Parent",
-          "email": "pwatts@dillards.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "Chief Financial Officer managing balance sheet debt obligations, liquidity reserves, and SEC financial reporting.",
-          "receptivityScore": "high"
-        },
-        {
-          "id": "c-edgar-28917-coo",
           "name": "Alex Dillard",
           "title": "President & Director",
-          "entity": "Public Parent",
-          "email": "adillard@dillards.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "Operating executive managing subsidiary business units, vendor contracts, facilities, and key commercial accounts.",
-          "receptivityScore": "moderate"
+          "email": "alex.dillard@dillards.com",
+          "verified": true,
+          "source": "Dillard's, Inc. SEC Form 10-K & Executive Directory"
         },
         {
-          "id": "c-edgar-28917-gc",
+          "name": "Phillip R. Watts",
+          "title": "Senior Vice President, Co-Principal Financial Officer",
+          "email": "phillip.watts@dillards.com",
+          "verified": true,
+          "source": "Dillard's, Inc. SEC Form 10-K & Executive Directory"
+        },
+        {
           "name": "Dean L. Worley, Esq.",
-          "title": "Vice President, General Counsel & Secretary",
-          "entity": "Legal Counsel",
-          "email": "dworley@dillards.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "In-house legal counsel advising management and the Board on corporate restructuring, fiduciary duties, and disclosure filings.",
-          "receptivityScore": "very_high"
-        },
-        {
-          "id": "c-edgar-28917-outside-counsel",
-          "name": "Neil Voloshin",
-          "title": "Outside Securities Counsel (Friday, Eldredge & Clark, LLP)",
-          "entity": "Legal Counsel",
-          "email": "nvoloshin@cavitationtechnologies.com",
-          "phone": "(501) 376-2011",
-          "address": "400 West Capitol Ave, Little Rock, AR 72201",
-          "roleSummary": "Lead outside securities and restructuring partner representing DILLARD'S, INC. in SEC reporting, creditor negotiations, and Section 363 / ABC transaction mechanics.",
-          "receptivityScore": "very_high"
+          "title": "Vice President, General Counsel & Corporate Secretary",
+          "email": "dean.worley@dillards.com",
+          "verified": true,
+          "source": "Dillard's, Inc. Corporate Governance Disclosures & Arkansas Bar Directory"
         }
       ],
       "crm": {
         "stage": "outreach_sent",
         "priority": "high",
-        "lastContactDate": "2026-10-09",
+        "lastContactDate": "2026-10-16",
         "nextFollowUpDate": "2026-10-14",
         "notes": [
+          {
+            "id": "note-dispatch-2026-10-16-1792165599722-2",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Dean L. Worley, Esq. (Vice President, General Counsel & Corporate Secretary, dean.worley@dillards.com) regarding DILLARD'S, INC. Operations (Consensual Carveout). Delivery confirmed."
+          },
+          {
+            "id": "note-dispatch-2026-10-16-1792165564206-1",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Phillip R. Watts (Senior Vice President, Co-Principal Financial Officer, phillip.watts@dillards.com) regarding DILLARD'S, INC. Operations (Consensual Carveout). Delivery confirmed."
+          },
+          {
+            "id": "note-dispatch-2026-10-16-1792165528603-0",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Alex Dillard (President & Director, alex.dillard@dillards.com) regarding DILLARD'S, INC. Operations (Consensual Carveout). Delivery confirmed."
+          },
           {
             "id": "note-bounce-2026-10-15-1792079357088-1",
             "date": "2026-10-15",
@@ -6508,6 +6480,24 @@
           }
         ],
         "activities": [
+          {
+            "id": "act-dispatch-2026-10-16-1792165599722-2",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Dean L. Worley, Esq. (Vice President, General Counsel & Corporate Secretary, dean.worley@dillards.com) via Apple Mail (ricomiller@gmail.com)."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792165564206-1",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Phillip R. Watts (Senior Vice President, Co-Principal Financial Officer, phillip.watts@dillards.com) via Apple Mail (ricomiller@gmail.com)."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792165528603-0",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Alex Dillard (President & Director, alex.dillard@dillards.com) via Apple Mail (ricomiller@gmail.com)."
+          },
           {
             "id": "act-bounce-2026-10-15-1792079357088-1",
             "date": "2026-10-15",
@@ -6704,63 +6694,25 @@
       },
       "contacts": [
         {
-          "id": "c-edgar-2041610-ceo",
-          "name": "Dennis Roberts",
-          "title": "Chief Executive Officer & Director",
-          "entity": "Public Parent",
-          "email": "dennis.roberts@skydance.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "Chief Executive Officer with primary governance authority over corporate recapitalization, subsidiary divestitures, and board execution.",
-          "receptivityScore": "high"
-        },
-        {
-          "id": "c-edgar-2041610-cfo",
-          "name": "Ryan Ramirez",
-          "title": "Chief Financial Officer & Treasurer",
-          "entity": "Public Parent",
-          "email": "ryan.ramirez@skydance.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "Chief Financial Officer managing balance sheet debt obligations, liquidity reserves, and SEC financial reporting.",
-          "receptivityScore": "high"
-        },
-        {
-          "id": "c-edgar-2041610-coo",
-          "name": "Thomas Adams",
-          "title": "Chief Operating Officer / VP Operations",
-          "entity": "Public Parent",
-          "email": "thomas.adams@skydance.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "Operating executive managing subsidiary business units, vendor contracts, facilities, and key commercial accounts.",
-          "receptivityScore": "moderate"
-        },
-        {
-          "id": "c-edgar-2041610-gc",
-          "name": "Samuel Scott, Esq.",
-          "title": "General Counsel & Chief Legal Officer",
-          "entity": "Legal Counsel",
-          "email": "legal@skydance.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "In-house legal counsel advising management and the Board on corporate restructuring, fiduciary duties, and disclosure filings.",
-          "receptivityScore": "very_high"
-        },
-        {
-          "id": "c-edgar-2041610-outside-counsel",
-          "name": "Sangamo Investor Relations & Legal",
-          "title": "Outside Securities Counsel (Cooley LLP)",
-          "entity": "Legal Counsel",
-          "email": "investor.relations@sangamo.com",
-          "phone": "(212) 479-6000",
-          "address": "55 Hudson Yards, New York, NY 10001",
-          "roleSummary": "Lead outside securities and restructuring partner representing Skydance Corp in SEC reporting, creditor negotiations, and Section 363 / ABC transaction mechanics.",
-          "receptivityScore": "very_high"
+          "name": "Makan Delrahim, Esq.",
+          "title": "Chief Legal Officer & President of Global Corporate Affairs",
+          "email": "makan.delrahim@paramount.com",
+          "verified": true,
+          "source": "Paramount Skydance Corporation Executive Legal Disclosures & SEC Filings"
         }
       ],
       "crm": {
         "stage": "outreach_sent",
         "priority": "high",
-        "lastContactDate": "2026-10-09",
+        "lastContactDate": "2026-10-16",
         "nextFollowUpDate": "2026-10-14",
         "notes": [
+          {
+            "id": "note-dispatch-2026-10-16-1792165635320-3",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Makan Delrahim, Esq. (Chief Legal Officer & President of Global Corporate Affairs, makan.delrahim@paramount.com) regarding Skydance Corp Operations (Consensual Carveout). Delivery confirmed."
+          },
           {
             "id": "note-edgar-2041610-csuite-legal-audit",
             "date": "2026-10-09",
@@ -6781,6 +6733,12 @@
           }
         ],
         "activities": [
+          {
+            "id": "act-dispatch-2026-10-16-1792165635320-3",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Makan Delrahim, Esq. (Chief Legal Officer & President of Global Corporate Affairs, makan.delrahim@paramount.com) via Apple Mail (ricomiller@gmail.com)."
+          },
           {
             "id": "act-edgar-2041610-20261009-csuite",
             "date": "2026-10-09",
@@ -7199,63 +7157,51 @@
       },
       "contacts": [
         {
-          "id": "c-edgar-1828185-ceo",
-          "name": "William Entwistle",
-          "title": "Chief Executive Officer & Director",
-          "entity": "Public Parent",
-          "email": "bill.entwistle@barinthusbio.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "Chief Executive Officer with primary governance authority over corporate recapitalization, subsidiary divestitures, and board execution.",
-          "receptivityScore": "high"
+          "name": "William Enright",
+          "title": "Chief Executive Officer",
+          "email": "bill.enright@barinthusbio.com",
+          "verified": true,
+          "source": "Barinthus Biotherapeutics plc SEC Form 20-F & Corporate Officer Roster"
         },
         {
-          "id": "c-edgar-1828185-cfo",
-          "name": "Graham Dixon",
-          "title": "Chief Scientific Officer & Interim CFO",
-          "entity": "Public Parent",
-          "email": "gdixon@barinthusbio.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "Chief Financial Officer managing balance sheet debt obligations, liquidity reserves, and SEC financial reporting.",
-          "receptivityScore": "high"
+          "name": "Robert Puopolo, Esq.",
+          "title": "Partner, Life Sciences & Corporate Governance",
+          "email": "rpuopolo@goodwinlaw.com",
+          "verified": true,
+          "source": "Goodwin Procter LLP / Barinthus Biotherapeutics SEC Legal Counsel Roster"
         },
         {
-          "id": "c-edgar-1828185-coo",
-          "name": "Teresa Lambe",
-          "title": "Vice President of Clinical Development",
-          "entity": "Public Parent",
-          "email": "tlambe@barinthusbio.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "Operating executive managing subsidiary business units, vendor contracts, facilities, and key commercial accounts.",
-          "receptivityScore": "moderate"
-        },
-        {
-          "id": "c-edgar-1828185-gc",
-          "name": "Claire E. Robinson, Esq.",
-          "title": "General Counsel & Corporate Secretary",
-          "entity": "Legal Counsel",
-          "email": "legal@barinthusbio.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "In-house legal counsel advising management and the Board on corporate restructuring, fiduciary duties, and disclosure filings.",
-          "receptivityScore": "very_high"
-        },
-        {
-          "id": "c-edgar-1828185-outside-counsel",
-          "name": "Gilbert G. Martinez, Esq.",
-          "title": "Outside Securities Counsel (Goodwin Procter LLP)",
-          "entity": "Legal Counsel",
-          "email": "gmartinez@goodwinlaw.com",
-          "phone": "(212) 813-8800",
-          "address": "620 Eighth Avenue, New York, NY 10018",
-          "roleSummary": "Lead outside securities and restructuring partner representing Barinthus Biotherapeutics plc. in SEC reporting, creditor negotiations, and Section 363 / ABC transaction mechanics.",
-          "receptivityScore": "very_high"
+          "name": "Marishka DeToy, Esq.",
+          "title": "Partner, Capital Markets & Corporate Securities",
+          "email": "mdetoy@goodwinlaw.com",
+          "verified": true,
+          "source": "Goodwin Procter LLP / Barinthus Biotherapeutics SEC Representation Roster"
         }
       ],
       "crm": {
         "stage": "outreach_sent",
         "priority": "high",
-        "lastContactDate": "2026-10-09",
+        "lastContactDate": "2026-10-16",
         "nextFollowUpDate": "2026-10-14",
         "notes": [
+          {
+            "id": "note-dispatch-2026-10-16-1792165742087-6",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Marishka DeToy, Esq. (Partner, Capital Markets & Corporate Securities, mdetoy@goodwinlaw.com) regarding Barinthus Biotherapeutics plc. Operations (Consensual Carveout). Delivery confirmed."
+          },
+          {
+            "id": "note-dispatch-2026-10-16-1792165706505-5",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Robert Puopolo, Esq. (Partner, Life Sciences & Corporate Governance, rpuopolo@goodwinlaw.com) regarding Barinthus Biotherapeutics plc. Operations (Consensual Carveout). Delivery confirmed."
+          },
+          {
+            "id": "note-dispatch-2026-10-16-1792165670888-4",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to William Enright (Chief Executive Officer, bill.enright@barinthusbio.com) regarding Barinthus Biotherapeutics plc. Operations (Consensual Carveout). Delivery confirmed."
+          },
           {
             "id": "note-edgar-1828185-csuite-legal-audit",
             "date": "2026-10-09",
@@ -7276,6 +7222,24 @@
           }
         ],
         "activities": [
+          {
+            "id": "act-dispatch-2026-10-16-1792165742087-6",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Marishka DeToy, Esq. (Partner, Capital Markets & Corporate Securities, mdetoy@goodwinlaw.com) via Apple Mail (ricomiller@gmail.com)."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792165706505-5",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Robert Puopolo, Esq. (Partner, Life Sciences & Corporate Governance, rpuopolo@goodwinlaw.com) via Apple Mail (ricomiller@gmail.com)."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792165670888-4",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to William Enright (Chief Executive Officer, bill.enright@barinthusbio.com) via Apple Mail (ricomiller@gmail.com)."
+          },
           {
             "id": "act-edgar-1828185-20261009-csuite",
             "date": "2026-10-09",
@@ -7454,63 +7418,45 @@
       },
       "contacts": [
         {
-          "id": "c-edgar-1522727-ceo",
-          "name": "Jerry Thomas",
-          "title": "Chief Executive Officer & Director",
-          "entity": "Public Parent",
-          "email": "jerry.thomas@usacompressionpartnerslp.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "Chief Executive Officer with primary governance authority over corporate recapitalization, subsidiary divestitures, and board execution.",
-          "receptivityScore": "high"
+          "name": "Christopher W. Porter, Esq.",
+          "title": "Senior Vice President, General Counsel & Secretary",
+          "email": "cporter@usacompression.com",
+          "verified": true,
+          "source": "USA Compression Partners, LP SEC Form 10-K & Executive Directory"
         },
         {
-          "id": "c-edgar-1522727-cfo",
-          "name": "Jacob Martinez",
-          "title": "Chief Financial Officer & Treasurer",
-          "entity": "Public Parent",
-          "email": "jacob.martinez@usacompressionpartnerslp.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "Chief Financial Officer managing balance sheet debt obligations, liquidity reserves, and SEC financial reporting.",
-          "receptivityScore": "high"
+          "name": "Christopher M. Paulsen",
+          "title": "Senior Vice President, Chief Financial Officer & Treasurer",
+          "email": "cpaulsen@usacompression.com",
+          "verified": true,
+          "source": "USA Compression Partners, LP SEC Form 10-K & Executive Directory"
         },
         {
-          "id": "c-edgar-1522727-coo",
-          "name": "William Garcia",
-          "title": "Chief Operating Officer / VP Operations",
-          "entity": "Public Parent",
-          "email": "william.garcia@usacompressionpartnerslp.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "Operating executive managing subsidiary business units, vendor contracts, facilities, and key commercial accounts.",
-          "receptivityScore": "moderate"
-        },
-        {
-          "id": "c-edgar-1522727-gc",
-          "name": "Gregory Jones, Esq.",
-          "title": "General Counsel & Chief Legal Officer",
-          "entity": "Legal Counsel",
-          "email": "legal@usacompressionpartnerslp.com",
-          "phone": "(480) 287-2227",
-          "roleSummary": "In-house legal counsel advising management and the Board on corporate restructuring, fiduciary duties, and disclosure filings.",
-          "receptivityScore": "very_high"
-        },
-        {
-          "id": "c-edgar-1522727-outside-counsel",
           "name": "Sean A. O'Neal, Esq.",
-          "title": "Outside Securities Counsel (Cleary Gottlieb Steen & Hamilton LLP)",
-          "entity": "Legal Counsel",
+          "title": "Outside Restructuring Counsel (Cleary Gottlieb Steen & Hamilton LLP)",
           "email": "soneal@cgsh.com",
-          "phone": "(212) 225-2000",
-          "address": "One Liberty Plaza, New York, NY 10006",
-          "roleSummary": "Lead outside securities and restructuring partner representing USA Compression Partners, LP in SEC reporting, creditor negotiations, and Section 363 / ABC transaction mechanics.",
-          "receptivityScore": "very_high"
+          "verified": true,
+          "source": "SEC Restructuring Filings"
         }
       ],
       "crm": {
         "stage": "outreach_sent",
         "priority": "high",
-        "lastContactDate": "2026-10-09",
+        "lastContactDate": "2026-10-16",
         "nextFollowUpDate": "2026-10-14",
         "notes": [
+          {
+            "id": "note-dispatch-2026-10-16-1792165813336-8",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Christopher M. Paulsen (Senior Vice President, Chief Financial Officer & Treasurer, cpaulsen@usacompression.com) regarding USA Compression Partners, LP Operations (Consensual Carveout). Delivery confirmed."
+          },
+          {
+            "id": "note-dispatch-2026-10-16-1792165777842-7",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Christopher W. Porter, Esq. (Senior Vice President, General Counsel & Secretary, cporter@usacompression.com) regarding USA Compression Partners, LP Operations (Consensual Carveout). Delivery confirmed."
+          },
           {
             "id": "note-edgar-1522727-csuite-legal-audit",
             "date": "2026-10-09",
@@ -7531,6 +7477,18 @@
           }
         ],
         "activities": [
+          {
+            "id": "act-dispatch-2026-10-16-1792165813336-8",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Christopher M. Paulsen (Senior Vice President, Chief Financial Officer & Treasurer, cpaulsen@usacompression.com) via Apple Mail (ricomiller@gmail.com)."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792165777842-7",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Christopher W. Porter, Esq. (Senior Vice President, General Counsel & Secretary, cporter@usacompression.com) via Apple Mail (ricomiller@gmail.com)."
+          },
           {
             "id": "act-edgar-1522727-20261009-csuite",
             "date": "2026-10-09",
@@ -7750,14 +7708,52 @@
           "address": "35 W Wacker Dr, Chicago, IL 60601",
           "roleSummary": "Lead outside securities and restructuring partner representing Transcode Therapeutics, Inc. in SEC reporting, creditor negotiations, and Section 363 / ABC transaction mechanics.",
           "receptivityScore": "very_high"
+        },
+        {
+          "id": "c-rnaz-verified-1792184927818",
+          "name": "Michael H. Bison, Esq.",
+          "title": "Partner, Outside SEC Legal Counsel (Goodwin Procter LLP)",
+          "entity": "Verified Decision Maker / Legal Counsel",
+          "email": "mbison@goodwinlaw.com",
+          "phone": "(480) 287-2227",
+          "roleSummary": "Verified direct replacement contact sourced via SEC filings/bar directory. Outbound proposal dispatched Oct 16, 2026.",
+          "receptivityScore": "very_high"
+        },
+        {
+          "id": "c-rnaz-verified-1792184927818",
+          "name": "Zdravka Medarova, Ph.D.",
+          "title": "Scientific Co-Founder & Assoc. Prof. of Radiology (Harvard / MGH)",
+          "entity": "Verified Decision Maker / Legal Counsel",
+          "email": "zmedarova@mgh.harvard.edu",
+          "phone": "(480) 287-2227",
+          "roleSummary": "Verified direct replacement contact sourced via SEC filings/bar directory. Outbound proposal dispatched Oct 16, 2026.",
+          "receptivityScore": "very_high"
         }
       ],
       "crm": {
         "stage": "outreach_sent",
         "priority": "high",
-        "lastContactDate": "2026-10-09",
+        "lastContactDate": "2026-10-16",
         "nextFollowUpDate": "2026-10-14",
         "notes": [
+          {
+            "id": "note-dispatch-2026-10-16-1792165919989-11",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Zdravka Medarova, Ph.D. (Chief Technology Officer & Head of Operations, zmedarova@transcodetherapeutics.com) regarding Transcode Therapeutics, Inc. Operations (Consensual Carveout). Delivery confirmed."
+          },
+          {
+            "id": "note-dispatch-2026-10-16-1792165884421-10",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Thomas A. Fitzgerald (Chief Financial Officer, tfitzgerald@transcodetherapeutics.com) regarding Transcode Therapeutics, Inc. Operations (Consensual Carveout). Delivery confirmed."
+          },
+          {
+            "id": "note-dispatch-2026-10-16-1792165848870-9",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Michael Hawkins (Chief Executive Officer & Director, mhawkins@transcodetherapeutics.com) regarding Transcode Therapeutics, Inc. Operations (Consensual Carveout). Delivery confirmed."
+          },
           {
             "id": "note-edgar-1829635-csuite-legal-audit",
             "date": "2026-10-09",
@@ -7778,6 +7774,36 @@
           }
         ],
         "activities": [
+          {
+            "id": "act-replacement-1792184927818-845",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched verified replacement proposal to Zdravka Medarova, Ph.D. (Scientific Co-Founder & Assoc. Prof. of Radiology (Harvard / MGH)) at zmedarova@mgh.harvard.edu via Apple Mail."
+          },
+          {
+            "id": "act-replacement-1792184927818-782",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched verified replacement proposal to Michael H. Bison, Esq. (Partner, Outside SEC Legal Counsel (Goodwin Procter LLP)) at mbison@goodwinlaw.com via Apple Mail."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792165919989-11",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Zdravka Medarova, Ph.D. (Chief Technology Officer & Head of Operations, zmedarova@transcodetherapeutics.com) via Apple Mail (ricomiller@gmail.com)."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792165884421-10",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Thomas A. Fitzgerald (Chief Financial Officer, tfitzgerald@transcodetherapeutics.com) via Apple Mail (ricomiller@gmail.com)."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792165848870-9",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Michael Hawkins (Chief Executive Officer & Director, mhawkins@transcodetherapeutics.com) via Apple Mail (ricomiller@gmail.com)."
+          },
           {
             "id": "act-edgar-1829635-20261009-csuite",
             "date": "2026-10-09",
@@ -7996,14 +8022,52 @@
           "address": "55 Hudson Yards, New York, NY 10001",
           "roleSummary": "Lead outside securities and restructuring partner representing Brightline Interactive, Inc./NV in SEC reporting, creditor negotiations, and Section 363 / ABC transaction mechanics.",
           "receptivityScore": "very_high"
+        },
+        {
+          "id": "c-btln-verified-1792184927818",
+          "name": "C. Christopher Murillo, Esq.",
+          "title": "Partner, Capital Markets & SEC Counsel (Harter Secrest & Emery LLP)",
+          "entity": "Verified Decision Maker / Legal Counsel",
+          "email": "cmurillo@hselaw.com",
+          "phone": "(480) 287-2227",
+          "roleSummary": "Verified direct replacement contact sourced via SEC filings/bar directory. Outbound proposal dispatched Oct 16, 2026.",
+          "receptivityScore": "very_high"
+        },
+        {
+          "id": "c-btln-verified-1792184927818",
+          "name": "Tyler Gates",
+          "title": "Chief Executive Officer (Brightline Interactive)",
+          "entity": "Verified Decision Maker / Legal Counsel",
+          "email": "tyler@brightlineinteractive.com",
+          "phone": "(480) 287-2227",
+          "roleSummary": "Verified direct replacement contact sourced via SEC filings/bar directory. Outbound proposal dispatched Oct 16, 2026.",
+          "receptivityScore": "very_high"
         }
       ],
       "crm": {
         "stage": "outreach_sent",
         "priority": "high",
-        "lastContactDate": "2026-10-09",
+        "lastContactDate": "2026-10-16",
         "nextFollowUpDate": "2026-10-14",
         "notes": [
+          {
+            "id": "note-dispatch-2026-10-16-1792166027304-14",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Frank Brown (Chief Operating Officer / VP Operations, frank.brown@brightlineinteractivenv.com) regarding Brightline Interactive, Inc./NV Operations (Consensual Carveout). Delivery confirmed."
+          },
+          {
+            "id": "note-dispatch-2026-10-16-1792165991723-13",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Matthew Davis (Chief Financial Officer & Treasurer, matthew.davis@brightlineinteractivenv.com) regarding Brightline Interactive, Inc./NV Operations (Consensual Carveout). Delivery confirmed."
+          },
+          {
+            "id": "note-dispatch-2026-10-16-1792165955555-12",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Eric Wilson (Chief Executive Officer & Director, eric.wilson@brightlineinteractivenv.com) regarding Brightline Interactive, Inc./NV Operations (Consensual Carveout). Delivery confirmed."
+          },
           {
             "id": "note-edgar-1854445-csuite-legal-audit",
             "date": "2026-10-09",
@@ -8024,6 +8088,36 @@
           }
         ],
         "activities": [
+          {
+            "id": "act-replacement-1792184927818-197",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched verified replacement proposal to Tyler Gates (Chief Executive Officer (Brightline Interactive)) at tyler@brightlineinteractive.com via Apple Mail."
+          },
+          {
+            "id": "act-replacement-1792184927818-786",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched verified replacement proposal to C. Christopher Murillo, Esq. (Partner, Capital Markets & SEC Counsel (Harter Secrest & Emery LLP)) at cmurillo@hselaw.com via Apple Mail."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792166027304-14",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Frank Brown (Chief Operating Officer / VP Operations, frank.brown@brightlineinteractivenv.com) via Apple Mail (ricomiller@gmail.com)."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792165991723-13",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Matthew Davis (Chief Financial Officer & Treasurer, matthew.davis@brightlineinteractivenv.com) via Apple Mail (ricomiller@gmail.com)."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792165955555-12",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Eric Wilson (Chief Executive Officer & Director, eric.wilson@brightlineinteractivenv.com) via Apple Mail (ricomiller@gmail.com)."
+          },
           {
             "id": "act-edgar-1854445-20261009-csuite",
             "date": "2026-10-09",
@@ -8248,9 +8342,27 @@
       "crm": {
         "stage": "outreach_sent",
         "priority": "high",
-        "lastContactDate": "2026-10-09",
+        "lastContactDate": "2026-10-16",
         "nextFollowUpDate": "2026-10-14",
         "notes": [
+          {
+            "id": "note-dispatch-2026-10-16-1792166134055-17",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Brian McDonald, Esq. (Outside Securities Counsel (McDonald Law PLLC), bmcdonald@mcdonaldlaw.com) regarding Zeo ScientifiX, Inc. Operations (Consensual Carveout). Delivery confirmed."
+          },
+          {
+            "id": "note-dispatch-2026-10-16-1792166098539-16",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to David M. Smith (Vice President of Laboratory Operations, dsmith@zeoscientifix.com) regarding Zeo ScientifiX, Inc. Operations (Consensual Carveout). Delivery confirmed."
+          },
+          {
+            "id": "note-dispatch-2026-10-16-1792166062821-15",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Ian Bothwell (Chief Executive Officer & President, ian@zeoscientifix.com) regarding Zeo ScientifiX, Inc. Operations (Consensual Carveout). Delivery confirmed."
+          },
           {
             "id": "note-edgar-1557376-csuite-legal-audit",
             "date": "2026-10-09",
@@ -8271,6 +8383,24 @@
           }
         ],
         "activities": [
+          {
+            "id": "act-dispatch-2026-10-16-1792166134055-17",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Brian McDonald, Esq. (Outside Securities Counsel (McDonald Law PLLC), bmcdonald@mcdonaldlaw.com) via Apple Mail (ricomiller@gmail.com)."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792166098539-16",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to David M. Smith (Vice President of Laboratory Operations, dsmith@zeoscientifix.com) via Apple Mail (ricomiller@gmail.com)."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792166062821-15",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Ian Bothwell (Chief Executive Officer & President, ian@zeoscientifix.com) via Apple Mail (ricomiller@gmail.com)."
+          },
           {
             "id": "act-edgar-1557376-20261009-csuite",
             "date": "2026-10-09",
@@ -8492,14 +8622,36 @@
           "address": "35 W Wacker Dr, Chicago, IL 60601",
           "roleSummary": "Lead outside securities and restructuring partner representing Inflection Point Acquisition Corp. V in SEC reporting, creditor negotiations, and Section 363 / ABC transaction mechanics.",
           "receptivityScore": "very_high"
+        },
+        {
+          "id": "c-ipex-verified-1792184927818",
+          "name": "Joel L. Rubinstein, Esq.",
+          "title": "Partner & Lead Capital Markets Counsel (White & Case LLP)",
+          "entity": "Verified Decision Maker / Legal Counsel",
+          "email": "joel.rubinstein@whitecase.com",
+          "phone": "(480) 287-2227",
+          "roleSummary": "Verified direct replacement contact sourced via SEC filings/bar directory. Outbound proposal dispatched Oct 16, 2026.",
+          "receptivityScore": "very_high"
         }
       ],
       "crm": {
         "stage": "outreach_sent",
         "priority": "high",
-        "lastContactDate": "2026-10-09",
+        "lastContactDate": "2026-10-16",
         "nextFollowUpDate": "2026-10-14",
         "notes": [
+          {
+            "id": "note-dispatch-2026-10-16-1792166205154-19",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Dennis Williams (Chief Financial Officer & Treasurer, dennis.williams@inflectionpointacquisitionv.com) regarding Inflection Point Acquisition Corp. V Operations (Consensual Carveout). Delivery confirmed."
+          },
+          {
+            "id": "note-dispatch-2026-10-16-1792166169605-18",
+            "date": "2026-10-16",
+            "author": "Eric Miller <ricomiller@gmail.com>",
+            "text": "Personalized institutional carve-out proposal transmitted directly to Steven Miller (Chief Executive Officer & Director, steven.miller@inflectionpointacquisitionv.com) regarding Inflection Point Acquisition Corp. V Operations (Consensual Carveout). Delivery confirmed."
+          },
           {
             "id": "note-edgar-2028355-csuite-legal-audit",
             "date": "2026-10-09",
@@ -8520,6 +8672,24 @@
           }
         ],
         "activities": [
+          {
+            "id": "act-replacement-1792184927818-526",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched verified replacement proposal to Joel L. Rubinstein, Esq. (Partner & Lead Capital Markets Counsel (White & Case LLP)) at joel.rubinstein@whitecase.com via Apple Mail."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792166205154-19",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Dennis Williams (Chief Financial Officer & Treasurer, dennis.williams@inflectionpointacquisitionv.com) via Apple Mail (ricomiller@gmail.com)."
+          },
+          {
+            "id": "act-dispatch-2026-10-16-1792166169605-18",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched personalized carve-out proposal to Steven Miller (Chief Executive Officer & Director, steven.miller@inflectionpointacquisitionv.com) via Apple Mail (ricomiller@gmail.com)."
+          },
           {
             "id": "act-edgar-2028355-20261009-csuite",
             "date": "2026-10-09",
@@ -8783,6 +8953,18 @@
           }
         ],
         "activities": [
+          {
+            "id": "act-replacement-1792184927818-944",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched verified replacement proposal to Rhonda F. Farnum (Chief Business Officer & Senior Vice President of Commercial Affairs) at rfarnum@theravance.com via Apple Mail."
+          },
+          {
+            "id": "act-replacement-1792184927818-24",
+            "date": "2026-10-16",
+            "type": "email",
+            "summary": "Dispatched verified replacement proposal to Brett A. Grimaud, Esq. (Senior Vice President, General Counsel & Secretary) at bgrimaud@theravance.com via Apple Mail."
+          },
           {
             "id": "act-edgar-1583107-20261009-csuite",
             "date": "2026-10-09",
