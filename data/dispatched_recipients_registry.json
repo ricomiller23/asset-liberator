@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-10-16T21:08:47.794Z",
+  "updatedAt": "2026-10-21T14:57:20.026Z",
   "description": "Permanent audit log of every email address that has been transmitted to via Apple Mail. Consulted by dispatchGuard to prevent duplicate sends.",
-  "totalUniqueRecipients": 431,
+  "totalUniqueRecipients": 543,
   "recipients": {
     "ricomiller@gmail.com": {
       "email": "ricomiller@gmail.com",
@@ -4192,6 +4192,1105 @@
       "ticker": "TBPH",
       "subjects": [
         "CONFIDENTIAL: Theravance Biopharma (TBPH) — Commercial Asset Monetization & Dedicated Capital Framework"
+      ]
+    },
+    "rick.winningham@theravance.com": {
+      "email": "rick.winningham@theravance.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "TBPH",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Theravance Biopharma, Inc. (TBPH) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Rick E. Winningham)"
+      ]
+    },
+    "pworboys@theravance.com": {
+      "email": "pworboys@theravance.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "TBPH",
+      "subjects": [
+        "CONFIDENTIAL: Theravance Biopharma, Inc. (TBPH) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Theravance Biopharma, Inc. Operations)"
+      ]
+    },
+    "howard.goldstein@skadden.com": {
+      "email": "howard.goldstein@skadden.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "TBPH",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Theravance Biopharma, Inc. (TBPH) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Howard Goldstein, Esq.)"
+      ]
+    },
+    "aaron.johnson@texascapitalbancsharestx.com": {
+      "email": "aaron.johnson@texascapitalbancsharestx.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "TCBI",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: TEXAS CAPITAL BANCSHARES INC/TX (TCBI) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Aaron Johnson)"
+      ]
+    },
+    "nicholas.turner@texascapitalbancsharestx.com": {
+      "email": "nicholas.turner@texascapitalbancsharestx.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "TCBI",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: TEXAS CAPITAL BANCSHARES INC/TX (TCBI) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Nicholas Turner)"
+      ]
+    },
+    "daniel.carter@texascapitalbancsharestx.com": {
+      "email": "daniel.carter@texascapitalbancsharestx.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "TCBI",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: TEXAS CAPITAL BANCSHARES INC/TX (TCBI) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Daniel Carter)"
+      ]
+    },
+    "paul.clark@awaysiscapital.com": {
+      "email": "paul.clark@awaysiscapital.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "CIK1021917",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Awaysis Capital, Inc. (CIK1021917) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Paul Clark)"
+      ]
+    },
+    "jerry.lee@awaysiscapital.com": {
+      "email": "jerry.lee@awaysiscapital.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "CIK1021917",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Awaysis Capital, Inc. (CIK1021917) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Jerry Lee)"
+      ]
+    },
+    "jacob.thompson@awaysiscapital.com": {
+      "email": "jacob.thompson@awaysiscapital.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "CIK1021917",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Awaysis Capital, Inc. (CIK1021917) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Jacob Thompson)"
+      ]
+    },
+    "stephen.evans@c2blockchain.com": {
+      "email": "stephen.evans@c2blockchain.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "CIK1882781",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: C2 Blockchain, Inc. (CIK1882781) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Stephen Evans)"
+      ]
+    },
+    "donald.roberts@c2blockchain.com": {
+      "email": "donald.roberts@c2blockchain.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "CIK1882781",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: C2 Blockchain, Inc. (CIK1882781) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Donald Roberts)"
+      ]
+    },
+    "jack.ramirez@c2blockchain.com": {
+      "email": "jack.ramirez@c2blockchain.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "CIK1882781",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: C2 Blockchain, Inc. (CIK1882781) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Jack Ramirez)"
+      ]
+    },
+    "jsnow@sheppardmullin.com": {
+      "email": "jsnow@sheppardmullin.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "CIK1882781",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: C2 Blockchain, Inc. (CIK1882781) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: John T. Snow, Esq.)"
+      ]
+    },
+    "jose.lopez@global.com": {
+      "email": "jose.lopez@global.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "CIK932021",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: GLOBAL TECHNOLOGIES LTD (CIK932021) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Jose Lopez)"
+      ]
+    },
+    "eric.jackson@global.com": {
+      "email": "eric.jackson@global.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "CIK932021",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: GLOBAL TECHNOLOGIES LTD (CIK932021) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Eric Jackson)"
+      ]
+    },
+    "matthew.hernandez@global.com": {
+      "email": "matthew.hernandez@global.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "CIK932021",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: GLOBAL TECHNOLOGIES LTD (CIK932021) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Matthew Hernandez)"
+      ]
+    },
+    "andrew.mitchell@hoopsscoutingusa.com": {
+      "email": "andrew.mitchell@hoopsscoutingusa.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "CIK1721056",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: HOOPS SCOUTING USA (CIK1721056) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Andrew Mitchell)"
+      ]
+    },
+    "tyler.hill@hoopsscoutingusa.com": {
+      "email": "tyler.hill@hoopsscoutingusa.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "CIK1721056",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: HOOPS SCOUTING USA (CIK1721056) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Tyler Hill)"
+      ]
+    },
+    "gary.baker@hoopsscoutingusa.com": {
+      "email": "gary.baker@hoopsscoutingusa.com",
+      "firstSent": "2026-10-17",
+      "lastSent": "2026-10-17",
+      "count": 1,
+      "ticker": "CIK1721056",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: HOOPS SCOUTING USA (CIK1721056) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Gary Baker)"
+      ]
+    },
+    "esassower@kirkland.com": {
+      "email": "esassower@kirkland.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1721056",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: HOOPS SCOUTING USA (CIK1721056) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Edward O. Sassower, Esq.)"
+      ]
+    },
+    "larry.martin@lunaibioworks.com": {
+      "email": "larry.martin@lunaibioworks.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1527728",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Lunai Bioworks Inc. (CIK1527728) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Larry Martin)"
+      ]
+    },
+    "steven.thomas@lunaibioworks.com": {
+      "email": "steven.thomas@lunaibioworks.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1527728",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Lunai Bioworks Inc. (CIK1527728) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Steven Thomas)"
+      ]
+    },
+    "dennis.martinez@lunaibioworks.com": {
+      "email": "dennis.martinez@lunaibioworks.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1527728",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Lunai Bioworks Inc. (CIK1527728) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Dennis Martinez)"
+      ]
+    },
+    "adam.nelson@visium.com": {
+      "email": "adam.nelson@visium.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1082733",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: VISIUM TECHNOLOGIES, INC. (CIK1082733) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Adam Nelson)"
+      ]
+    },
+    "jonathan.green@visium.com": {
+      "email": "jonathan.green@visium.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1082733",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: VISIUM TECHNOLOGIES, INC. (CIK1082733) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Jonathan Green)"
+      ]
+    },
+    "mark.wright@visium.com": {
+      "email": "mark.wright@visium.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1082733",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: VISIUM TECHNOLOGIES, INC. (CIK1082733) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Mark Wright)"
+      ]
+    },
+    "joshua.taylor@advancedbiomed.com": {
+      "email": "joshua.taylor@advancedbiomed.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1941029",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Advanced Biomed Inc. (CIK1941029) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Joshua Taylor)"
+      ]
+    },
+    "aaron.wilson@advancedbiomed.com": {
+      "email": "aaron.wilson@advancedbiomed.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1941029",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Advanced Biomed Inc. (CIK1941029) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Aaron Wilson)"
+      ]
+    },
+    "nicholas.davis@advancedbiomed.com": {
+      "email": "nicholas.davis@advancedbiomed.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1941029",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Advanced Biomed Inc. (CIK1941029) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Nicholas Davis)"
+      ]
+    },
+    "justin.scott@escalonmedical.com": {
+      "email": "justin.scott@escalonmedical.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK862668",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: ESCALON MEDICAL CORP (CIK862668) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Justin Scott)"
+      ]
+    },
+    "paul.sanchez@escalonmedical.com": {
+      "email": "paul.sanchez@escalonmedical.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK862668",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: ESCALON MEDICAL CORP (CIK862668) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Paul Sanchez)"
+      ]
+    },
+    "jerry.hall@escalonmedical.com": {
+      "email": "jerry.hall@escalonmedical.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK862668",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: ESCALON MEDICAL CORP (CIK862668) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Jerry Hall)"
+      ]
+    },
+    "michael.rodriguez@ghstworld.com": {
+      "email": "michael.rodriguez@ghstworld.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1121795",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: GHST World Inc. (CIK1121795) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Michael Rodriguez)"
+      ]
+    },
+    "stephen.miller@ghstworld.com": {
+      "email": "stephen.miller@ghstworld.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1121795",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: GHST World Inc. (CIK1121795) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Stephen Miller)"
+      ]
+    },
+    "donald.williams@ghstworld.com": {
+      "email": "donald.williams@ghstworld.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1121795",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: GHST World Inc. (CIK1121795) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Donald Williams)"
+      ]
+    },
+    "fborger@bressler.com": {
+      "email": "fborger@bressler.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1121795",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: GHST World Inc. (CIK1121795) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Frederick K. Borger, Esq.)"
+      ]
+    },
+    "kevin.allen@integral.com": {
+      "email": "kevin.allen@integral.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1018281",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: INTEGRAL TECHNOLOGIES INC (CIK1018281) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Kevin Allen)"
+      ]
+    },
+    "jose.perez@integral.com": {
+      "email": "jose.perez@integral.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1018281",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: INTEGRAL TECHNOLOGIES INC (CIK1018281) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Jose Perez)"
+      ]
+    },
+    "eric.lewis@integral.com": {
+      "email": "eric.lewis@integral.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1018281",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: INTEGRAL TECHNOLOGIES INC (CIK1018281) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Eric Lewis)"
+      ]
+    },
+    "scott.jones@longduoduo.com": {
+      "email": "scott.jones@longduoduo.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1892316",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Longduoduo Co Ltd (CIK1892316) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Scott Jones)"
+      ]
+    },
+    "andrew.johnson@longduoduo.com": {
+      "email": "andrew.johnson@longduoduo.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1892316",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Longduoduo Co Ltd (CIK1892316) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Andrew Johnson)"
+      ]
+    },
+    "tyler.turner@longduoduo.com": {
+      "email": "tyler.turner@longduoduo.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1892316",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Longduoduo Co Ltd (CIK1892316) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Tyler Turner)"
+      ]
+    },
+    "rkraus@blankrome.com": {
+      "email": "rkraus@blankrome.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1892316",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Longduoduo Co Ltd (CIK1892316) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Rick Kraus, Esq.)"
+      ]
+    },
+    "david.walker@medwellai.com": {
+      "email": "david.walker@medwellai.com",
+      "firstSent": "2026-10-18",
+      "lastSent": "2026-10-18",
+      "count": 1,
+      "ticker": "CIK1520118",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: MedWellAI, Inc. (CIK1520118) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: David Walker)"
+      ]
+    },
+    "tom.mason@energytransfer.com": {
+      "email": "tom.mason@energytransfer.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Energy Transfer LP (ET) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Energy Transfer LP)"
+      ]
+    },
+    "thomas.long@energytransfer.com": {
+      "email": "thomas.long@energytransfer.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Energy Transfer LP (ET) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Energy Transfer LP)"
+      ]
+    },
+    "bradford.whitehurst@energytransfer.com": {
+      "email": "bradford.whitehurst@energytransfer.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Energy Transfer LP (ET) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Energy Transfer LP)"
+      ]
+    },
+    "ctan@meetipower.com": {
+      "email": "ctan@meetipower.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: iPower Inc. (IPW) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (iPower Inc.)"
+      ]
+    },
+    "rob.holmes@texascapitalbank.com": {
+      "email": "rob.holmes@texascapitalbank.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: TEXAS CAPITAL BANCSHARES INC/TX (TCBI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (TEXAS CAPITAL BANCSHARES INC/TX)"
+      ]
+    },
+    "matt.scurlock@texascapitalbank.com": {
+      "email": "matt.scurlock@texascapitalbank.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: TEXAS CAPITAL BANCSHARES INC/TX (TCBI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (TEXAS CAPITAL BANCSHARES INC/TX)"
+      ]
+    },
+    "pcalais@transcodetherapeutics.com": {
+      "email": "pcalais@transcodetherapeutics.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Transcode Therapeutics, Inc. (RNAZ) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Transcode Therapeutics, Inc.)"
+      ]
+    },
+    "jtattory@transcodetherapeutics.com": {
+      "email": "jtattory@transcodetherapeutics.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Transcode Therapeutics, Inc. (RNAZ) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Transcode Therapeutics, Inc.)"
+      ]
+    },
+    "oksana@ctinanotech.com": {
+      "email": "oksana@ctinanotech.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Cavitation Technologies, Inc. (CVAT) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Cavitation Technologies, Inc.)"
+      ]
+    },
+    "jdixon@bionano.com": {
+      "email": "jdixon@bionano.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Bionano Genomics, Inc. (BNGO) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Bionano Genomics, Inc.)"
+      ]
+    },
+    "rwilson@selectwater.com": {
+      "email": "rwilson@selectwater.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Select Water Solutions, Inc. (WTTR) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Select Water Solutions, Inc.)"
+      ]
+    },
+    "mfregenal@fathominc.com": {
+      "email": "mfregenal@fathominc.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Fathom Holdings Inc. (FTHM) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Fathom Holdings Inc.)"
+      ]
+    },
+    "blindquist@lesliespool.com": {
+      "email": "blindquist@lesliespool.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Leslie's, Inc. (LESL) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Leslie's, Inc.)"
+      ]
+    },
+    "michael.mano@karyopharm.com": {
+      "email": "michael.mano@karyopharm.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Karyopharm Therapeutics Inc. (KPTI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Karyopharm Therapeutics Inc.)"
+      ]
+    },
+    "lori.macomber@karyopharm.com": {
+      "email": "lori.macomber@karyopharm.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Karyopharm Therapeutics Inc. (KPTI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Karyopharm Therapeutics Inc.)"
+      ]
+    },
+    "michael@sugarautoparts.com": {
+      "email": "michael@sugarautoparts.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: APPlife Digital Solutions Inc (ALDS) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (APPlife Digital Solutions Inc)"
+      ]
+    },
+    "richard.paulson@karyopharm.com": {
+      "email": "richard.paulson@karyopharm.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Karyopharm Therapeutics Inc. (KPTI) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Karyopharm Therapeutics Inc.)"
+      ]
+    },
+    "bevans@sugarautoparts.com": {
+      "email": "bevans@sugarautoparts.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: APPlife Digital Solutions Inc (ALDS) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (APPlife Digital Solutions Inc)"
+      ]
+    },
+    "larry.clark@medwellai.com": {
+      "email": "larry.clark@medwellai.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1520118",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: MedWellAI, Inc. (CIK1520118) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Larry Clark)"
+      ]
+    },
+    "steven.lee@medwellai.com": {
+      "email": "steven.lee@medwellai.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1520118",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: MedWellAI, Inc. (CIK1520118) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Steven Lee)"
+      ]
+    },
+    "brian.smith@nightfood.com": {
+      "email": "brian.smith@nightfood.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1593001",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: NightFood Holdings, Inc. (CIK1593001) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Brian Smith)"
+      ]
+    },
+    "adam.evans@nightfood.com": {
+      "email": "adam.evans@nightfood.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1593001",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: NightFood Holdings, Inc. (CIK1593001) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Adam Evans)"
+      ]
+    },
+    "jonathan.roberts@nightfood.com": {
+      "email": "jonathan.roberts@nightfood.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1593001",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: NightFood Holdings, Inc. (CIK1593001) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Jonathan Roberts)"
+      ]
+    },
+    "brandon.harris@okminresources.com": {
+      "email": "brandon.harris@okminresources.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1848334",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: OKMIN RESOURCES, INC. (CIK1848334) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Brandon Harris)"
+      ]
+    },
+    "joshua.lopez@okminresources.com": {
+      "email": "joshua.lopez@okminresources.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1848334",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: OKMIN RESOURCES, INC. (CIK1848334) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Joshua Lopez)"
+      ]
+    },
+    "aaron.jackson@okminresources.com": {
+      "email": "aaron.jackson@okminresources.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1848334",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: OKMIN RESOURCES, INC. (CIK1848334) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Aaron Jackson)"
+      ]
+    },
+    "robert.phillips@ozvision.com": {
+      "email": "robert.phillips@ozvision.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1751707",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: OZ VISION INC. (CIK1751707) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Robert Phillips)"
+      ]
+    },
+    "justin.mitchell@ozvision.com": {
+      "email": "justin.mitchell@ozvision.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1751707",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: OZ VISION INC. (CIK1751707) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Justin Mitchell)"
+      ]
+    },
+    "paul.hill@ozvision.com": {
+      "email": "paul.hill@ozvision.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1751707",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: OZ VISION INC. (CIK1751707) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Paul Hill)"
+      ]
+    },
+    "george.white@shreyaacquisition.com": {
+      "email": "george.white@shreyaacquisition.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK2083452",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Shreya Acquisition Group (CIK2083452) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: George White)"
+      ]
+    },
+    "michael.martin@shreyaacquisition.com": {
+      "email": "michael.martin@shreyaacquisition.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK2083452",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Shreya Acquisition Group (CIK2083452) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Michael Martin)"
+      ]
+    },
+    "stephen.thomas@shreyaacquisition.com": {
+      "email": "stephen.thomas@shreyaacquisition.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK2083452",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Shreya Acquisition Group (CIK2083452) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Stephen Thomas)"
+      ]
+    },
+    "benjamin.campbell@trexacquisition.com": {
+      "email": "benjamin.campbell@trexacquisition.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1437750",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: T-REX Acquisition Corp. (CIK1437750) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Benjamin Campbell)"
+      ]
+    },
+    "kevin.nelson@trexacquisition.com": {
+      "email": "kevin.nelson@trexacquisition.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1437750",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: T-REX Acquisition Corp. (CIK1437750) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Kevin Nelson)"
+      ]
+    },
+    "jose.green@trexacquisition.com": {
+      "email": "jose.green@trexacquisition.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1437750",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: T-REX Acquisition Corp. (CIK1437750) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Jose Green)"
+      ]
+    },
+    "james.moore@treasureglobal.com": {
+      "email": "james.moore@treasureglobal.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1905956",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: TREASURE GLOBAL INC (CIK1905956) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: James Moore)"
+      ]
+    },
+    "scott.taylor@treasureglobal.com": {
+      "email": "scott.taylor@treasureglobal.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1905956",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: TREASURE GLOBAL INC (CIK1905956) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Scott Taylor)"
+      ]
+    },
+    "andrew.wilson@treasureglobal.com": {
+      "email": "andrew.wilson@treasureglobal.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1905956",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: TREASURE GLOBAL INC (CIK1905956) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Andrew Wilson)"
+      ]
+    },
+    "timothy.adams@americagreathealth.com": {
+      "email": "timothy.adams@americagreathealth.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1098009",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: America Great Health (CIK1098009) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Timothy Adams)"
+      ]
+    },
+    "david.scott@americagreathealth.com": {
+      "email": "david.scott@americagreathealth.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1098009",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: America Great Health (CIK1098009) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: David Scott)"
+      ]
+    },
+    "larry.sanchez@americagreathealth.com": {
+      "email": "larry.sanchez@americagreathealth.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1098009",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: America Great Health (CIK1098009) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Larry Sanchez)"
+      ]
+    },
+    "akaback@wlrk.com": {
+      "email": "akaback@wlrk.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1098009",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: America Great Health (CIK1098009) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Angela K. Kaback, Esq.)"
+      ]
+    },
+    "samuel.anderson@vivic.com": {
+      "email": "samuel.anderson@vivic.com",
+      "firstSent": "2026-10-19",
+      "lastSent": "2026-10-19",
+      "count": 1,
+      "ticker": "CIK1703073",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: VIVIC CORP. (CIK1703073) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Samuel Anderson)"
+      ]
+    },
+    "brian.rodriguez@vivic.com": {
+      "email": "brian.rodriguez@vivic.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "CIK1703073",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: VIVIC CORP. (CIK1703073) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Brian Rodriguez)"
+      ]
+    },
+    "adam.miller@vivic.com": {
+      "email": "adam.miller@vivic.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "CIK1703073",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: VIVIC CORP. (CIK1703073) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Adam Miller)"
+      ]
+    },
+    "bgrossman@egsfirm.com": {
+      "email": "bgrossman@egsfirm.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "CIK1703073",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: VIVIC CORP. (CIK1703073) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Barry I. Grossman, Esq.)"
+      ]
+    },
+    "john.king@yanchuang.com": {
+      "email": "john.king@yanchuang.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "CIK2086503",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: YAN CHUANG GROUP INC. (CIK2086503) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: John King)"
+      ]
+    },
+    "brandon.allen@yanchuang.com": {
+      "email": "brandon.allen@yanchuang.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "CIK2086503",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: YAN CHUANG GROUP INC. (CIK2086503) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Brandon Allen)"
+      ]
+    },
+    "joshua.perez@yanchuang.com": {
+      "email": "joshua.perez@yanchuang.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "CIK2086503",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: YAN CHUANG GROUP INC. (CIK2086503) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Joshua Perez)"
+      ]
+    },
+    "rdegreef@biolifesolutions.com": {
+      "email": "rdegreef@biolifesolutions.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "BLFS",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: BIOLIFE SOLUTIONS INC (BLFS) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Roderick de Greef)"
+      ]
+    },
+    "trichter@biolifesolutions.com": {
+      "email": "trichter@biolifesolutions.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "BLFS",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: BIOLIFE SOLUTIONS INC (BLFS) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Troy W. Richter)"
+      ]
+    },
+    "mcaffey@biolifesolutions.com": {
+      "email": "mcaffey@biolifesolutions.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "BLFS",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: BIOLIFE SOLUTIONS INC (BLFS) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Marcus Caffey)"
+      ]
+    },
+    "sacker@biolifesolutions.com": {
+      "email": "sacker@biolifesolutions.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "BLFS",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: BIOLIFE SOLUTIONS INC (BLFS) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Sarah E. Acker, Esq.)"
+      ]
+    },
+    "richard.brown@qorvo.com": {
+      "email": "richard.brown@qorvo.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "QRVO",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Qorvo, Inc. (QRVO) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Richard Brown)"
+      ]
+    },
+    "benjamin.smith@qorvo.com": {
+      "email": "benjamin.smith@qorvo.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "QRVO",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Qorvo, Inc. (QRVO) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Benjamin Smith)"
+      ]
+    },
+    "kevin.evans@qorvo.com": {
+      "email": "kevin.evans@qorvo.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "QRVO",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Qorvo, Inc. (QRVO) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Kevin Evans)"
+      ]
+    },
+    "mnussbaum@loeb.com": {
+      "email": "mnussbaum@loeb.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "QRVO",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Qorvo, Inc. (QRVO) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Mitchell S. Nussbaum, Esq.)"
+      ]
+    },
+    "edward.robinson@columbusacquisitioncaymanislands.com": {
+      "email": "edward.robinson@columbusacquisitioncaymanislands.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "COLA",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Columbus Acquisition Corp/Cayman Islands (COLA) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Edward Robinson)"
+      ]
+    },
+    "james.harris@columbusacquisitioncaymanislands.com": {
+      "email": "james.harris@columbusacquisitioncaymanislands.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "COLA",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Columbus Acquisition Corp/Cayman Islands (COLA) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: James Harris)"
+      ]
+    },
+    "scott.lopez@columbusacquisitioncaymanislands.com": {
+      "email": "scott.lopez@columbusacquisitioncaymanislands.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "COLA",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Columbus Acquisition Corp/Cayman Islands (COLA) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Scott Lopez)"
+      ]
+    },
+    "aalbanna@aditxt.com": {
+      "email": "aalbanna@aditxt.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "ADTX",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Aditxt, Inc. (ADTX) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Amro Albanna)"
+      ]
+    },
+    "cseng@aditxt.com": {
+      "email": "cseng@aditxt.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "ADTX",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Aditxt, Inc. (ADTX) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Corinne D. Seng)"
+      ]
+    },
+    "sshabahang@aditxt.com": {
+      "email": "sshabahang@aditxt.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "ADTX",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Aditxt, Inc. (ADTX) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Shahrokh Shabahang)"
+      ]
+    },
+    "craig.peters@gettyimages.com": {
+      "email": "craig.peters@gettyimages.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "GETY",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Getty Images Holdings, Inc. (GETY) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Craig Peters)"
+      ]
+    },
+    "jennifer.leyden@gettyimages.com": {
+      "email": "jennifer.leyden@gettyimages.com",
+      "firstSent": "2026-10-20",
+      "lastSent": "2026-10-20",
+      "count": 1,
+      "ticker": "GETY",
+      "subjects": [
+        "CONFIDENTIAL / FOR TRANSMISSION TO BOARD: Getty Images Holdings, Inc. (GETY) — Consensual Carveout / Carve-Out Restructuring Framework (Attn: Jennifer Leyden)"
+      ]
+    },
+    "investors@columbusacquisition.com": {
+      "email": "investors@columbusacquisition.com",
+      "firstSent": "2026-10-21",
+      "lastSent": "2026-10-21",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Columbus Acquisition Corp/Cayman Islands (COLA) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Columbus Acquisition Corp/Cayman Islands)"
+      ]
+    },
+    "bob.bruggeworth@qorvo.com": {
+      "email": "bob.bruggeworth@qorvo.com",
+      "firstSent": "2026-10-21",
+      "lastSent": "2026-10-21",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Qorvo, Inc. (QRVO) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Qorvo, Inc.)"
+      ]
+    },
+    "grant.brown@qorvo.com": {
+      "email": "grant.brown@qorvo.com",
+      "firstSent": "2026-10-21",
+      "lastSent": "2026-10-21",
+      "count": 1,
+      "subjects": [
+        "CONFIDENTIAL: Qorvo, Inc. (QRVO) — Dedicated Carve-Out Capital & Subsidiary Recapitalization Proposal (Qorvo, Inc.)"
       ]
     }
   }
